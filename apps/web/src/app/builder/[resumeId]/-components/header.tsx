@@ -14,9 +14,10 @@ import {
 	PencilSimpleLineIcon,
 	SidebarSimpleIcon,
 	TrashSimpleIcon,
+	UploadSimpleIcon,
 	WarningCircleIcon,
 } from "@phosphor-icons/react";
-import { useTransition } from "react";
+import { useRef, useTransition } from "react";
 import { toast } from "sonner";
 import { match } from "ts-pattern";
 import { Button } from "@reactive-resume/ui/components/button";
@@ -33,6 +34,7 @@ import {
 	useCurrentResume,
 	usePatchResume,
 	useResumeStore,
+	useUpdateResumeData,
 } from "@/features/resume/builder/draft";
 import { ResumeDownloadDialog } from "@/features/resume/export/download-dialog";
 import { useConfirm } from "@/hooks/use-confirm";
@@ -87,6 +89,7 @@ export function BuilderHeader() {
 			</div>
 
 			<div className="flex min-w-0 flex-1 items-center justify-end gap-x-1">
+				<ResumeImportButton />
 				<ResumeDownloadButton />
 
 				<Button size="icon" variant="ghost" className="hidden md:flex" onClick={() => toggleSidebar("right")}>
@@ -99,6 +102,57 @@ export function BuilderHeader() {
 				</Button>
 			</div>
 		</div>
+	);
+}
+
+function ResumeImportButton() {
+	const resumeId = useCurrentBuilderResumeSelector((resume) => resume.id);
+	const updateResumeData = useUpdateResumeData();
+	const inputRef = useRef<HTMLInputElement>(null);
+
+	// Only show the import button in the Master CV
+	if (resumeId !== "master-cv") return null;
+
+	const handleImport = async (e: React.ChangeEvent<HTMLInputElement>) => {
+		const file = e.target.files?.[0];
+		if (!file) return;
+
+		try {
+			const text = await file.text();
+			const parsed = JSON.parse(text);
+			if (parsed?.basics && parsed.sections) {
+				updateResumeData((draft) => {
+					Object.assign(draft, parsed);
+				});
+				toast.success(t`Data imported successfully. Reloading...`);
+				// Force reload the page so the builder syncs and renders the new data properly
+				window.location.reload();
+			} else {
+				toast.error(t`Invalid JSON structure.`);
+			}
+		} catch (_error) {
+			toast.error(t`Failed to import data.`);
+		}
+
+		if (inputRef.current) inputRef.current.value = "";
+	};
+
+	return (
+		<>
+			<input type="file" ref={inputRef} className="hidden" accept="application/json" onChange={handleImport} />
+			<Button
+				size="sm"
+				variant="outline"
+				aria-label={t`Import data`}
+				onClick={() => inputRef.current?.click()}
+				className="px-2 sm:px-2.5"
+			>
+				<UploadSimpleIcon className="sm:me-1.5" />
+				<span className="hidden sm:inline">
+					<Trans>Import</Trans>
+				</span>
+			</Button>
+		</>
 	);
 }
 
