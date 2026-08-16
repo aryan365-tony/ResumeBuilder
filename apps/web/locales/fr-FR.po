@@ -27,18 +27,13 @@ msgstr ""
 msgid "\"{0} · {1}\" and its full timeline will be permanently deleted. This can't be undone."
 msgstr "\"{0} · {1}\" et tout son historique seront supprimés définitivement. Cette action est irréversible."
 
-#: src/routes/_home/-sections/footer.tsx
-#: src/routes/_home/-sections/hero.tsx
-msgid "(opens in new tab)"
-msgstr "(s'ouvre dans un nouvel onglet)"
-
 #. placeholder {0}: section.items.length
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
 msgid "{0, plural, one {# item} other {# items}}"
 msgstr "{0, plural, one {# élément} other {# éléments}}"
 
-#. placeholder {0}: item.roles.length
-#: src/routes/builder/$resumeId/-sidebar/left/sections/experience.tsx
+#. placeholder {0}: item.roles?.length || 0
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "{0, plural, one {# role} other {# roles}}"
 msgstr "{0, plural, one {# poste} other {# postes}}"
 
@@ -46,12 +41,6 @@ msgstr "{0, plural, one {# poste} other {# postes}}"
 #: src/features/applications/components/insights-view.tsx
 msgid "{0} applications tracked"
 msgstr "{0} candidatures suivies"
-
-#. Character count readout for the rich-text editor
-#. placeholder {0}: state.characterCount
-#: src/components/input/rich-input.tsx
-msgid "{0} characters"
-msgstr "{0} caractères"
 
 #. placeholder {0}: importable.length
 #: src/features/applications/components/import-applications-sheet.tsx
@@ -68,96 +57,22 @@ msgstr "{0} refusées"
 msgid "{0} skipped (missing company/role)"
 msgstr "{0} ignorée(s) (entreprise/poste manquant)"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "{column, plural, one {# Column} other {# Columns}}"
 msgstr "{column, plural, one {# Colonne} other {# Colonnes}}"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "{label} over the last 30 days"
-msgstr "{label} au cours des 30 derniers jours"
+#: src/app/builder/[resumeId]/-sidebar/right/sections/information.tsx
+msgid "<0>This is a private instance of CV Builder.</0>"
+msgstr ""
 
-#: src/routes/_home/-sections/hero.tsx
-msgid "<0>Finally,</0><1>A free and open-source resume builder</1>"
-msgstr "<0>Enfin,</0><1>Un outil de création de CV gratuit et open-source</1>"
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "A copy of the resume has been created."
+msgstr ""
 
-#: src/routes/_home/-sections/faq.tsx
-msgctxt "Home page FAQ section heading with each word visually separated into individual spans"
-msgid "<0>Frequently</0><1>Asked</1><2>Questions</2>"
-msgstr "<0>Foire</0><1>Aux</1><2>Questions</2>"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "<0>Thank you for using Reactive Resume! This app is a labor of love, created mostly in my spare time, with wonderful support from open-source contributors around the world.</0><1>If Reactive Resume has been helpful to you, and you'd like to help keep it free and open for everyone, please consider making a donation. Every little bit is appreciated!</1>"
-msgstr "<0>Merci d'utiliser Reactive Resume ! Cette application est le fruit d'un travail d'amour, créé principalement pendant mon temps libre, avec le soutien merveilleux de contributeurs open-source du monde entier.</0><1>Si Reactive Resume vous a été utile et que vous aimeriez qu'elle reste gratuite et ouverte à tous, envisagez de faire un don. Chaque petit geste est apprécié !</1>"
-
-#: src/dialogs/api-key/create.tsx
-msgid "1 month"
-msgstr "1 mois"
-
-#: src/dialogs/api-key/create.tsx
-msgid "1 year"
-msgstr "1 an"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "12+ Templates"
-msgstr "12+ Modèles"
-
-#: src/dialogs/api-key/create.tsx
-msgid "3 months"
-msgstr "3 mois"
-
-#: src/dialogs/api-key/create.tsx
-msgid "6 months"
-msgstr "6 mois"
-
-#: src/features/settings/pages/profile.tsx
-msgid "A confirmation link has been sent to your current email address. Please check your inbox to confirm the change."
-msgstr "Un lien de confirmation a été envoyé à votre adresse email actuelle. Veuillez vérifier votre boîte de réception pour confirmer le changement."
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Un générateur de CV gratuit et open-source qui simplifie le processus de création, de mise à jour et de partage de votre CV."
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "A friendly nudge for the recruiter"
-msgstr "Une relance amicale pour le recruteur"
-
-#: src/routes/builder/$resumeId/-components/dock.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "A link to your resume has been copied to clipboard."
-msgstr "Un lien vers votre CV a été copié dans le presse-papiers."
-
-#: src/routes/_home/-sections/testimonials.tsx
-msgid "A lot of people have written to me over the years to share their experiences with Reactive Resume and how it has helped them, and I never get tired of reading them. If you have a story to share, let me know by sending me an email at <0>{email}</0>."
-msgstr "De nombreuses personnes m'ont écrit au fil des ans pour me faire part de leur expérience avec Reactive Resume et de l'aide qu'il leur a apportée, et je ne me lasse pas de les lire. Si vous avez une histoire à partager, faites-le moi savoir en m'envoyant un email à <0>{email}</0>."
-
-#: src/features/settings/pages/profile.tsx
-msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
-msgstr "Un nouveau lien de vérification a été envoyé à votre adresse email. Veuillez consulter votre boîte de réception pour vérifier votre compte."
-
-#: src/components/ui/copyright.tsx
-msgid "A passion project by <0>Amruth Pillai</0>."
-msgstr "Un projet-passion de <0>Amruth Pillai</0>."
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "A stretch"
-msgstr "Ambitieux"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "A4"
 msgstr "A4"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Absolutely! You can export your resume to PDF with a single click. The exported PDF maintains all your formatting and styling perfectly."
-msgstr "Absolument ! Vous pouvez exporter votre CV au format PDF en un seul clic. Le PDF exporté conserve parfaitement toutes vos mises en forme et votre style."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Access your resumes and data programmatically using the API."
-msgstr "Accédez à vos CVs et données par programme en utilisant l'API."
-
-#: src/routes/builder/$resumeId/-sidebar/left/index.tsx
-msgid "Account menu"
-msgstr "Menu du compte"
 
 #: src/features/applications/components/table-view.tsx
 msgid "Actions"
@@ -167,7 +82,7 @@ msgstr "Actes"
 msgid "Activate Semantic CSS"
 msgstr "Activer le CSS sémantique"
 
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Actual size (100%)"
 msgstr "Taille réelle (100 %)"
 
@@ -176,11 +91,11 @@ msgstr "Taille réelle (100 %)"
 msgid "Add"
 msgstr "Ajouter"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom-fields.tsx
 msgid "Add a custom field"
 msgstr "Ajouter un champ personnalisé"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Add a job you're applying to, link the resume you sent, and move it through your pipeline as things progress."
 msgstr "Ajoutez une offre à laquelle vous postulez, liez le CV envoyé et faites-la avancer dans votre pipeline au fil de son évolution."
 
@@ -193,60 +108,60 @@ msgstr "Ajouter un mot-clé..."
 msgid "Add a label to the URL"
 msgstr "Ajouter un libellé à l'URL"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/awards.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new award"
 msgstr "Ajouter une nouvelle récompense"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/certifications.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new certification"
 msgstr "Ajouter une nouvelle certification"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
 msgid "Add a new custom section"
 msgstr "Ajouter une nouvelle section personnalisée"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/education.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new education"
 msgstr "Ajouter une nouvelle formation"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/experience.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new experience"
 msgstr "Ajouter une nouvelle expérience"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/interests.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new interest"
 msgstr "Ajouter un nouveau centre d'intérêt"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Add a new item"
 msgstr "Ajouter un nouvel élément"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/languages.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new language"
 msgstr "Ajouter une nouvelle langue"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/profiles.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new profile"
 msgstr "Ajouter un nouveau profil"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/projects.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new project"
 msgstr "Ajouter un nouveau projet"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/publications.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new publication"
 msgstr "Ajouter une nouvelle publication"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/references.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new reference"
 msgstr "Ajouter une nouvelle référence"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/skills.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new skill"
 msgstr "Ajouter une nouvelle compétence"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/volunteer.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Add a new volunteer experience"
 msgstr "Ajouter une nouvelle expérience de bénévolat"
 
@@ -258,13 +173,9 @@ msgstr "Ajouter une note…"
 msgid "Add a tag and press Enter…"
 msgstr "Ajoutez une étiquette et appuyez sur Entrée…"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Add and test a provider before starting an agent thread."
-msgstr "Ajoutez et testez un fournisseur avant de démarrer un thread d'agent."
-
+#: src/app/dashboard/applications/page.client.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/command-palette/pages/navigation.tsx
-#: src/routes/dashboard/applications/index.tsx
 msgid "Add application"
 msgstr "Ajouter une candidature"
 
@@ -272,12 +183,15 @@ msgstr "Ajouter une candidature"
 msgid "Add contact"
 msgstr "Ajouter un contact"
 
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+msgid "Add from Master CV"
+msgstr ""
+
 #: src/components/input/chip-input.tsx
 msgid "Add keyword"
 msgstr "Ajouter un mot-clé"
 
-#: src/components/input/rich-input.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom-fields.tsx
 msgid "Add link"
 msgstr "Ajouter un lien"
 
@@ -285,13 +199,9 @@ msgstr "Ajouter un lien"
 msgid "Add multiple roles to show career progression at the same company."
 msgstr "Ajouter plusieurs postes pour montrer la progression de carrière dans la même entreprise."
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Add Page"
 msgstr "Ajouter une page"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Add Provider"
-msgstr "Ajouter un fournisseur"
 
 #: src/dialogs/resume/sections/experience.tsx
 msgid "Add Role"
@@ -305,145 +215,25 @@ msgstr "Ajouter une étiquette"
 msgid "Add to pipeline"
 msgstr "Ajouter au pipeline"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Adjust the resume for a remote-first role that values async communication and ownership."
-msgstr "Adaptez votre CV à un poste privilégiant le télétravail, qui valorise la communication asynchrone et l'autonomie."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Advanced"
-msgstr "Avancé"
-
 #: src/libs/locale.ts
 msgid "Afrikaans"
 msgstr "Afrikaans"
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/features/command-palette/pages/resumes.tsx
-msgid "Agent"
-msgstr "Agent"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Agent ready"
-msgstr "Agent prêt"
-
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Agents"
-msgstr "Agents"
-
-#: src/dialogs/resume/import.tsx
-msgid "AI"
-msgstr "IA"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable right now. Please try again in a moment."
-msgstr "La configuration de l'agent IA est actuellement indisponible. Veuillez réessayer ultérieurement."
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "AI agent setup is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "La configuration de l'agent IA est indisponible tant que REDIS_URL et ENCRYPTION_SECRET n'ont pas été configurés."
-
-#: src/routes/builder/$resumeId/-components/ai-assistant.tsx
-msgid "AI assistant"
-msgstr "Assistant IA"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable until REDIS_URL and ENCRYPTION_SECRET are configured."
-msgstr "La gestion du fournisseur d'IA est indisponible tant que REDIS_URL et ENCRYPTION_SECRET ne sont pas configurés."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI provider management is unavailable. Please try again."
-msgstr "La gestion des fournisseurs d'IA est indisponible. Veuillez réessayer."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI Providers"
-msgstr "Fournisseurs d'IA"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "AI providers require REDIS_URL and ENCRYPTION_SECRET to be configured."
-msgstr "Les fournisseurs d'IA exigent la configuration de REDIS_URL et ENCRYPTION_SECRET."
 
 #: src/libs/locale.ts
 msgid "Albanian"
 msgstr "Albanais"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Allow Public Access"
-msgstr "Autoriser l'accès public"
-
-#: src/features/auth/pages/register.tsx
-msgid "Already have an account? <0/>"
-msgstr "Vous avez déjà un compte ? <0/>"
-
 #: src/libs/locale.ts
 msgid "Amharic"
 msgstr "Amharique"
 
-#: src/components/layout/error-screen.tsx
-msgid "An unexpected error stopped this page from loading. You can try again or head back."
-msgstr "Une erreur inattendue a empêché le chargement de cette page. Vous pouvez réessayer ou revenir en arrière."
-
-#. Fallback toast when importing a resume fails for an unknown reason
 #: src/dialogs/resume/import.tsx
-msgid "An unknown error occurred while importing your resume."
-msgstr "Une erreur inconnue s'est produite lors de l'importation de votre CV."
+msgid "An error occurred while importing your resume."
+msgstr ""
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Analyze Resume"
-msgstr "Analyser le CV"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Analyzing…"
-msgstr "Analyse de…"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "And many more..."
-msgstr "Et bien d'autres..."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Anthropic Claude"
-msgstr "Anthropic Claude"
-
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Any tag"
 msgstr "Toute étiquette"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone visiting the resume's public URL must enter this password to access it."
-msgstr "Toute personne visitant l'URL public du CV doit saisir ce mot de passe pour y accéder."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone who has the resume's public URL will be able to view and download your resume without entering a password."
-msgstr "Toute personne disposant de l'URL publique du CV pourra consulter et télécharger votre CV sans avoir à saisir de mot de passe."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Anyone with the link can view and download the resume."
-msgstr "Toute personne avec ce lien peut voir et télécharger le CV."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "API Access"
-msgstr "Accès à l'API"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "API Key"
-msgstr "Clé API"
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/settings/api-keys.tsx
-msgid "API Keys"
-msgstr "Clés API"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "API keys are encrypted on the server and never shown again after saving."
-msgstr "Les clés API sont chiffrées sur le serveur et ne sont plus jamais affichées après leur enregistrement."
-
-#: src/features/settings/pages/api-keys.tsx
-msgid "API Reference"
-msgstr "Référence de l'API"
-
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "App"
-msgstr "App"
 
 #: src/features/applications/components/application-actions-menu.tsx
 msgid "Application actions"
@@ -453,27 +243,19 @@ msgstr "Actions de candidature"
 msgid "Application added to your pipeline."
 msgstr "Candidature ajoutée à votre pipeline."
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Application Copilot"
-msgstr "Copilote de candidature"
-
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Application deleted."
 msgstr "Candidature supprimée."
 
-#: src/routes/_home/-sections/statistics.tsx
-msgid "Application Statistics"
-msgstr "Statistiques d'application"
-
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Application updated."
 msgstr "Candidature mise à jour."
 
+#: src/app/dashboard/applications/page.client.tsx
+#: src/app/dashboard/layout.tsx
 #: src/features/command-palette/pages/navigation.tsx
 #: src/features/command-palette/pages/resumes.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/applications/index.tsx
 msgid "Applications"
 msgstr "Candidatures"
 
@@ -505,12 +287,10 @@ msgstr "Arabe"
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/table-view.tsx
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
 msgid "Archive"
 msgstr "Archive"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Archived"
 msgstr "Archivée"
 
@@ -518,59 +298,37 @@ msgstr "Archivée"
 msgid "Are you sure you want to close this dialog?"
 msgstr "Êtes-vous sûr de vouloir fermer cette fenêtre ?"
 
-#: src/features/settings/pages/api-keys.tsx
-msgid "Are you sure you want to delete this API key?"
-msgstr "Êtes-vous sûr de vouloir supprimer cette clé API ?"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
 msgid "Are you sure you want to delete this custom section?"
 msgstr "Êtes-vous sûr de vouloir supprimer cette section personnalisée ?"
 
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
 msgid "Are you sure you want to delete this item?"
 msgstr "Êtes-vous sûr de vouloir supprimer cet élément ?"
 
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Are you sure you want to delete this resume?"
 msgstr "Êtes-vous sûr de vouloir supprimer ce CV ?"
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Are you sure you want to delete your account?"
-msgstr "Êtes-vous sûr de vouloir supprimer votre compte ?"
-
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Are you sure you want to lock this resume?"
 msgstr "Êtes-vous sûr de vouloir verrouiller ce CV ?"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Are you sure you want to remove password protection?"
-msgstr "Êtes-vous sûr de vouloir supprimer la protection par mot de passe ?"
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Are you sure you want to reset this section?"
 msgstr "Êtes-vous sûr de vouloir réinitialiser cette section ?"
+
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Are you sure?"
+msgstr ""
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "Area of Study"
 msgstr "Domaine d'étude"
 
-#: src/features/command-palette/pages/navigation.tsx
-msgid "Artificial Intelligence"
-msgstr "Intelligence artificielle"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Ask anything about this resume"
-msgstr "Posez toutes vos questions concernant ce CV"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Aspect Ratio"
 msgstr "Format d'image"
-
-#: src/routes/_home/-sections/sponsors.tsx
-msgid "Atlas Cloud supports Reactive Resume as a project sponsor. If your company would like to sponsor the project, email <0>{sponsorshipEmail}</0>."
-msgstr "Atlas Cloud soutient Reactive Resume en tant que sponsor du projet. Si votre entreprise souhaite sponsoriser le projet, veuillez envoyer un e-mail à <0>{sponsorshipEmail}</0> ."
 
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
@@ -581,35 +339,9 @@ msgstr "Joindre une lettre de motivation (PDF)"
 msgid "Attach a resume file (PDF)"
 msgstr "Joindre un fichier de CV (PDF)"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Attach files"
-msgstr "Joindre des fichiers"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Attachment"
-msgstr "Pièce jointe"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Attachment uploaded."
-msgstr "Pièce jointe téléchargée."
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/settings/authentication/index.tsx
-msgid "Authentication"
-msgstr "Authentification"
-
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Auto-fill"
-msgstr "Remplissage automatique"
-
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Auto-fill failed. Paste the description instead."
-msgstr "Le remplissage automatique a échoué. Collez plutôt la description."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Available in multiple languages. If you would like to contribute, check out Crowdin."
-msgstr "Disponible en plusieurs langues. Si vous souhaitez contribuer, rendez-vous sur Crowdin."
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+msgid "Available from Master CV"
+msgstr ""
 
 #: src/dialogs/resume/sections/award.tsx
 msgctxt "(noun) person, organization, or entity that gives an award"
@@ -626,34 +358,13 @@ msgstr "Récompenses"
 msgid "Azerbaijani"
 msgstr "Azerbaïdjanais"
 
-#. Secondary navigation button on 2FA verification screen
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Back to Login"
-msgstr "Retour à la page de connexion"
-
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "Back to resumes"
-msgstr "Retour aux CV"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 msgid "Background Color"
 msgstr "Couleur de fond"
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Backup codes copied to clipboard."
-msgstr "Codes de secours copiés dans le presse-papiers."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Base URL"
-msgstr "URL de base"
 
 #: src/libs/resume/section.tsx
 msgid "Basics"
 msgstr "Infos de base"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Beautiful templates to choose from, with more on the way."
-msgstr "Vous avez le choix parmi de magnifiques modèles, et d'autres sont en cours d'élaboration."
 
 #: src/libs/locale.ts
 msgid "Bengali"
@@ -663,34 +374,22 @@ msgstr "Bengali"
 msgid "Best for applications, sharing, and printing."
 msgstr "Idéal pour les applications, le partage et l'impression."
 
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Blank draft"
-msgstr "Brouillon vierge"
-
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Board"
 msgstr "Tableau"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgctxt "Body Text (paragraphs, lists, etc.)"
 msgid "Body"
 msgstr "Corps"
 
-#: src/components/input/rich-input.tsx
-msgid "Bold"
-msgstr "Gras"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Border Radius"
 msgstr "Coins arrondis"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Border Width"
 msgstr "Largeur de la bordure"
-
-#: src/features/resume/public/public-resume.tsx
-msgid "Build your own resume"
-msgstr "Créez votre propre CV"
 
 #. Screen-reader dialog title for the command palette in the resume builder
 #: src/features/command-palette/index.tsx
@@ -709,72 +408,31 @@ msgstr "La suppression groupée a échoué. Veuillez réessayer."
 msgid "Bulk update failed. Please try again."
 msgstr "La mise à jour groupée a échoué. Veuillez réessayer."
 
-#: src/components/input/rich-input.tsx
-msgid "Bullet List"
-msgstr "Liste à puces"
-
-#. Tagline shown in app footer/about area
-#: src/components/ui/copyright.tsx
-#: src/routes/_home/-sections/features.tsx
-#: src/routes/_home/-sections/prefooter.tsx
-msgid "By the community, for the community."
-msgstr "Par la communauté, pour la communauté."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Can I export my resume to PDF?"
-msgstr "Puis-je exporter mon CV au format PDF ?"
-
-#. API key deletion confirmation dialog cancel action in settings
-#. Account deletion confirmation dialog cancel action in danger zone
 #. Confirmation dialog button label to abort deleting a custom section in resume builder
 #. Confirmation dialog button label to abort deleting a section item in resume builder
 #. Confirmation dialog button label to abort resetting a resume section
-#. Profile settings form action to discard unsaved edits
-#. Secondary action button to close two-factor setup dialog
-#: src/dialogs/auth/enable-two-factor.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 #: src/dialogs/resume/sections/custom.tsx
 #: src/dialogs/resume/sections/section-item-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
-#: src/features/settings/integrations/components/ai-section.tsx
-#: src/features/settings/pages/api-keys.tsx
-#: src/features/settings/pages/danger-zone.tsx
-#: src/features/settings/pages/profile.tsx
 #: src/hooks/use-prompt.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Cancel"
 msgstr "Annuler"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Cannot restore; the resume has changed since this edit was applied."
-msgstr "Impossible de restaurer le CV ; il a été modifié depuis cette modification."
 
 #: src/libs/locale.ts
 msgid "Catalan"
 msgstr "Catalan"
-
-#: src/components/input/rich-input.tsx
-msgid "Center Align"
-msgstr "Alignement centré"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Cerebras"
-msgstr "Cerveaux"
 
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
 #: src/libs/resume/section.tsx
 msgid "Certifications"
 msgstr "Certifications"
-
-#: src/routes/_home/-sections/header.tsx
-msgid "Change language"
-msgstr "Changer la langue"
 
 #: src/features/command-palette/pages/preferences/index.tsx
 msgid "Change language to…"
@@ -787,23 +445,6 @@ msgstr "Changer le thème en…"
 #: src/dialogs/resume/index.tsx
 msgid "Changed your mind? Rename your resume to something more descriptive."
 msgstr "Vous avez changé d'avis ? Renommez votre CV en quelque chose de plus descriptif."
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Changelog"
-msgstr "Historique des modifications"
-
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/$threadId.tsx
-msgid "Chat"
-msgstr "Chat"
-
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Check your email for a link to reset your password."
-msgstr "Consultez votre messagerie pour obtenir un lien pour réinitialiser votre mot de passe."
-
-#: src/features/auth/pages/register.tsx
-msgid "Check your email for a link to verify your account."
-msgstr "Consultez votre messagerie pour obtenir un lien pour vérifier votre compte."
 
 #: src/features/resume/stylesheet/status.tsx
 msgid "Checking"
@@ -821,25 +462,7 @@ msgstr "Chinois (simplifié)"
 msgid "Chinese (Traditional)"
 msgstr "Chinois (traditionnel)"
 
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Choose a model and resume draft."
-msgstr "Choisissez un modèle et un brouillon de CV."
-
-#. Preset or custom shade refer to the color picker
-#. Preset or custom shade refer to the color picker
-#: src/components/input/rich-input.tsx
-msgid "Choose a preset or custom shade."
-msgstr "Choisissez une teinte prédéfinie ou personnalisée."
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Choose a resume"
-msgstr "Choisissez un CV"
-
-#: src/routes/agent/index.tsx
-msgid "Choose an existing conversation from the sidebar, or start a new draft-focused thread."
-msgstr "Choisissez une conversation existante dans la barre latérale, ou créez une nouvelle discussion axée sur les brouillons."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/export.tsx
 msgid "Choose PDF, DOCX, Markdown, or JSON. Export your resume and cover letter separately when available."
 msgstr "Choisissez le format PDF, DOCX, Markdown ou JSON. Exportez votre CV et votre lettre de motivation séparément si possible."
 
@@ -847,14 +470,11 @@ msgstr "Choisissez le format PDF, DOCX, Markdown ou JSON. Exportez votre CV et v
 msgid "Circle"
 msgstr "Cercle"
 
-#. Clear the highlight color
-#. Clear the text color
-#: src/components/input/rich-input.tsx
 #: src/features/applications/components/table-view.tsx
 msgid "Clear"
 msgstr "Clair"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Clear filters"
 msgstr "Effacer les filtres"
 
@@ -866,16 +486,8 @@ msgstr "Sélection claire"
 msgid "Click here to select a file to import"
 msgstr "Cliquez ici pour sélectionner un fichier à importer"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Close AI assistant"
-msgstr "Assistant IA proche"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Cohere"
-msgstr "Adhérer"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Columns"
 msgstr "Colonnes"
 
@@ -890,10 +502,6 @@ msgstr "Palette de commandes"
 msgid "Command Palette - {currentPage}"
 msgstr "Palette de commandes - {currentPage}"
 
-#: src/routes/_home/-sections/footer.tsx
-msgid "Community"
-msgstr "Communauté"
-
 #: src/dialogs/resume/sections/experience.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Company"
@@ -903,43 +511,13 @@ msgstr "Entreprise"
 msgid "Company / Role"
 msgstr "Entreprise / poste"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Company A–Z"
 msgstr "Entreprise A–Z"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Compare this resume against this role URL and update keywords while keeping the voice concise and credible."
-msgstr "Comparez ce CV avec l'URL de ce poste et mettez à jour les mots-clés tout en conservant un style concis et crédible."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Completely free, forever, no hidden costs."
-msgstr "Entièrement gratuit, pour toujours, sans frais cachés."
-
-#. Account deletion confirmation dialog confirm action in danger zone
-#. Create API key dialog acknowledgment action after copying
-#: src/dialogs/api-key/create.tsx
-#: src/features/settings/pages/danger-zone.tsx
 #: src/hooks/use-prompt.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Confirm"
 msgstr "Confirmer"
-
-#. Authentication settings action to link a social login provider
-#: src/features/settings/authentication/components/social-provider.tsx
-msgid "Connect"
-msgstr "Se connecter"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Connected"
-msgstr "Connecté"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Connection failed"
-msgstr "Échec de la connexion"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Connection verified — provider is ready to use."
-msgstr "Connexion vérifiée — le fournisseur est prêt à l'emploi."
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Contacts"
@@ -950,131 +528,39 @@ msgstr "Personnes à contacter"
 msgid "Content"
 msgstr "Contenu"
 
-#. Button label to continue to dashboard after successful registration
-#. Final action button after saving backup codes
-#. Primary action button to proceed to next step in two-factor setup
-#: src/dialogs/auth/enable-two-factor.tsx
-#: src/features/auth/pages/register.tsx
-msgid "Continue"
-msgstr "Continuer"
-
-#: src/routes/dashboard/resumes/-components/cards/import-card.tsx
-#: src/routes/dashboard/resumes/-components/list-view.tsx
+#: src/app/dashboard/resumes/-components/cards/import-card.tsx
+#: src/app/dashboard/resumes/-components/list-view.tsx
 msgid "Continue where you left off"
 msgstr "Continuez là où vous vous êtes arrêté"
 
 #: src/dialogs/resume/import.tsx
-msgid "Continue where you left off by importing an existing resume you created using Reactive Resume or any another resume builder. Supported formats include PDF, Microsoft Word, as well as JSON files from Reactive Resume."
-msgstr "Reprenez là où vous vous étiez arrêté en important un CV que vous avez créé à l'aide de Reactive Resume ou d'un autre outil de création de CV. Les formats pris en charge sont les suivants : PDF, Microsoft Word, ainsi que les fichiers JSON de Reactive Resume."
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Contributions fund bug fixes, security updates, and continuous improvements to keep the app running smoothly."
-msgstr "Les contributions financent les corrections de bogues, les mises à jour de sécurité et les améliorations continues pour assurer le bon fonctionnement de l'application."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Conversation copied."
-msgstr "Conversation copiée."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Conversation JSON copied."
-msgstr "Conversation JSON copiée."
+msgid "continue where you left off by importing an existing resume you created using Elevate CV or any another resume builder. Supported formats include JSON files from Elevate CV."
+msgstr ""
 
 #: src/features/resume/stylesheet/legacy-banner.tsx
 msgid "Converted stylesheet draft"
 msgstr "Brouillon de feuille de style converti"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Copied to clipboard."
-msgstr "Copié dans le presse-papiers."
-
-#. Action button to copy two-factor backup codes to clipboard
-#: src/dialogs/auth/enable-two-factor.tsx
-#: src/features/applications/components/application-ai-copilot.tsx
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Copy"
-msgstr "Copier"
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Copy and store these backup codes in case you lose your device."
-msgstr "Copiez et conservez ces codes de secours au cas où vous perdriez votre appareil."
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Copy Backup Codes"
-msgstr "Copier les codes de secours"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Copy JSON"
-msgstr "Copier le JSON"
-
-#. Accessible label for the button that copies the two-factor secret key
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Copy secret"
-msgstr "Copier le secret"
-
 #: src/features/resume/stylesheet/toolbar.tsx
 msgid "Copy stylesheet"
 msgstr "Copier la feuille de style"
-
-#: src/dialogs/api-key/create.tsx
-msgid "Copy this secret key and use it in your applications to access your data."
-msgstr "Copiez cette clé secrète et utilisez-la dans vos applications pour accéder à vos données."
-
-#: src/routes/builder/$resumeId/-components/dock.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Copy URL"
-msgstr "Copier l'URL"
-
-#. Error description when AI provider cannot be reached during resume analysis
-#. Error shown when AI provider is unreachable during PDF/DOCX resume import
-#: src/dialogs/resume/import.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Could not reach the AI provider. Please try again."
-msgstr "Impossible de joindre le fournisseur d'IA. Veuillez réessayer."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Could not restore this patch."
-msgstr "Impossible de restaurer ce correctif."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Could not verify provider connection."
-msgstr "Impossible de vérifier la connexion au fournisseur."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Could not verify the connection. Check the API key, model, and base URL."
-msgstr "Impossible de vérifier la connexion. Veuillez vérifier la clé API, le modèle et l'URL de base."
-
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Couldn't add the application. Please try again."
-msgstr "Impossible d'ajouter la candidature. Veuillez réessayer."
 
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Couldn't delete the application."
 msgstr "Impossible de supprimer la candidature."
 
-#: src/features/applications/components/application-detail-sheet.tsx
-msgid "Couldn't delete the timeline entry."
-msgstr "Impossible de supprimer l’entrée de la chronologie."
-
 #: src/features/applications/components/board.tsx
 msgid "Couldn't move the application. Please try again."
 msgstr "Impossible de déplacer la candidature. Veuillez réessayer."
 
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Couldn't save"
 msgstr "Impossible de sauver"
-
-#: src/features/applications/components/application-detail-sheet.tsx
-msgid "Couldn't save the note."
-msgstr "Impossible d'enregistrer la note."
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Couldn't save your changes. Please try again."
 msgstr "Impossible d'enregistrer vos modifications. Veuillez réessayer."
-
-#: src/features/applications/components/application-detail-sheet.tsx
-msgid "Couldn't update the timeline entry."
-msgstr "Impossible de mettre à jour l’entrée de la chronologie."
 
 #: src/features/applications/components/file-attachment-field.tsx
 msgid "Couldn't upload the file. Please try again."
@@ -1092,19 +578,14 @@ msgstr "lettre de motivation"
 
 #. Fallback title for a custom cover letter item in resume builder when recipient is empty
 #. Fallback title for a custom cover letter item in resume builder when recipient is unavailable
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
 #: src/libs/resume/section.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
 msgid "Cover Letter"
 msgstr "Lettre de motivation"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Cover letter draft"
-msgstr "Brouillon de lettre de motivation"
-
-#. Create API key dialog submit action
-#: src/dialogs/api-key/create.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 #: src/dialogs/resume/index.tsx
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -1121,22 +602,8 @@ msgstr "Brouillon de lettre de motivation"
 #: src/dialogs/resume/sections/skill.tsx
 #: src/dialogs/resume/sections/summary-item.tsx
 #: src/dialogs/resume/sections/volunteer.tsx
-#: src/routes/dashboard/resumes/index.tsx
 msgid "Create"
 msgstr "Créer"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Create a copy tuned to this job"
-msgstr "Créer une copie adaptée à ce poste"
-
-#: src/features/auth/pages/register.tsx
-msgid "Create a new account"
-msgstr "Créer un nouveau compte"
-
-#: src/dialogs/api-key/create.tsx
-#: src/features/settings/pages/api-keys.tsx
-msgid "Create a new API key"
-msgstr "Créer une nouvelle clé API"
 
 #: src/dialogs/resume/sections/award.tsx
 msgid "Create a new award"
@@ -1186,10 +653,10 @@ msgstr "Créer une nouvelle publication"
 msgid "Create a new reference"
 msgstr "Créer une nouvelle référence"
 
+#: src/app/dashboard/resumes/-components/cards/create-card.tsx
+#: src/app/dashboard/resumes/-components/list-view.tsx
 #: src/dialogs/resume/index.tsx
 #: src/features/command-palette/pages/resumes.tsx
-#: src/routes/dashboard/resumes/-components/cards/create-card.tsx
-#: src/routes/dashboard/resumes/-components/list-view.tsx
 msgid "Create a new resume"
 msgstr "Créer un nouveau CV"
 
@@ -1209,52 +676,26 @@ msgstr "Créer une nouvelle expérience de bénévolat"
 msgid "Create a Sample Resume"
 msgstr "Créer un exemple de CV"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Create as many resumes as you want, without limits."
-msgstr "Créez autant de CV que vous le souhaitez, sans limite."
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Create from scratch"
-msgstr "Créer à partir de zéro"
-
-#. Call-to-action link from login page to account registration page
-#: src/features/auth/pages/login.tsx
-msgid "Create one now"
-msgstr "Créez-en un maintenant"
-
 #. Accessible label for create-resume split button group
 #: src/dialogs/resume/index.tsx
 msgid "Create resume with options"
 msgstr "Créer un CV avec des options"
 
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "Created"
 msgstr "Créé"
-
-#. placeholder {0}: result.name
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Created \"{0}\" and linked it to this application."
-msgstr "\"{0}\" a été créé et lié à cette candidature."
-
-#: src/dialogs/api-key/create.tsx
-msgid "Creating your API key..."
-msgstr "Création de votre clé API..."
 
 #: src/dialogs/resume/index.tsx
 msgid "Creating your resume..."
 msgstr "Création de votre CV..."
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Crop picture"
 msgstr "Image recadrée"
 
 #: src/features/applications/components/import-applications-sheet.tsx
 msgid "CSV data"
 msgstr "Données CSV"
-
-#: src/dialogs/auth/change-password.tsx
-msgid "Current Password"
-msgstr "Mot de passe actuel"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Current stage"
@@ -1264,11 +705,6 @@ msgstr "Étape actuelle"
 msgid "Custom"
 msgstr "Sur mesure"
 
-#. Authentication provider display name in account settings
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Custom OAuth"
-msgstr "OAuth personnalisé"
-
 #: src/libs/resume/section.tsx
 msgid "Custom Sections"
 msgstr "Sections personnalisées"
@@ -1277,22 +713,18 @@ msgstr "Sections personnalisées"
 msgid "Custom Styles"
 msgstr "Styles personnalisés"
 
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Customize how Reactive Resume looks and feels."
+msgstr ""
+
 #: src/libs/locale.ts
 msgid "Czech"
 msgstr "Tchèque"
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/settings/danger-zone.tsx
-msgid "Danger Zone"
-msgstr "Zone dangereuse"
 
 #: src/libs/locale.ts
 msgid "Danish"
 msgstr "Danois"
 
-#. Appearance theme option for dark mode
-#: src/features/user/dropdown-menu.tsx
 #: src/libs/theme.ts
 msgid "Dark"
 msgstr "Sombre"
@@ -1301,13 +733,17 @@ msgstr "Sombre"
 msgid "Dark theme"
 msgstr "Thème sombre"
 
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Dashboard"
-msgstr "Tableau de bord"
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Data exported successfully."
+msgstr ""
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Data Security"
-msgstr "Sécurité des données"
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Data imported successfully. Reloading..."
+msgstr ""
+
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Data Portability"
+msgstr ""
 
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
@@ -1315,67 +751,36 @@ msgstr "Sécurité des données"
 msgid "Date"
 msgstr "Date"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Date applied"
 msgstr "Date de candidature"
-
-#: src/components/input/rich-input.tsx
-msgid "Decrease indent"
-msgstr "Diminuer le retrait"
-
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "Decrease zoom"
-msgstr "Diminuer le zoom"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "DeepSeek"
-msgstr "DeepSeek"
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "Degree"
 msgstr "Diplôme"
 
-#. API key deletion confirmation dialog confirm action in settings
 #. Destructive confirmation button label when deleting a custom section in resume builder
 #. Destructive confirmation button label when deleting a section item in resume builder
-#. Passkey row action to remove the selected passkey
 #. Resume card context menu destructive action to remove a resume
 #. Resume card dropdown destructive action to remove a resume
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/dashboard/resumes/-components/menus/context-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/dropdown-menu.tsx
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
 #: src/features/applications/components/table-view.tsx
-#: src/features/settings/authentication/components/passkeys.tsx
-#: src/features/settings/pages/api-keys.tsx
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
-#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "Delete"
 msgstr "Supprimer"
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Delete Account"
-msgstr "Supprimer le compte"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Delete Page"
 msgstr "Supprimer la page"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Delete picture"
 msgstr "Supprimer l'image"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Delete provider"
-msgstr "Supprimer le fournisseur"
-
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "Delete this agent thread?"
-msgstr "Supprimer ce fil de discussion de l'agent ?"
 
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -1390,21 +795,12 @@ msgstr "Supprimer cette entrée de la chronologie ?"
 msgid "Delete timeline entry"
 msgstr "Supprimer l’entrée de la chronologie"
 
-#. placeholder {0}: result.deleted
+#. placeholder {0}: selected.size
 #: src/features/applications/components/table-view.tsx
 msgid "Deleted {0} application(s)."
 msgstr "{0} candidature(s) supprimée(s)."
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Deleting your account..."
-msgstr "Suppression de votre compte..."
-
-#: src/features/settings/pages/api-keys.tsx
-msgid "Deleting your API key..."
-msgstr "Suppression de votre clé API..."
-
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Deleting your resume..."
 msgstr "Suppression de votre CV en cours..."
 
@@ -1419,121 +815,45 @@ msgstr "Suppression de votre CV en cours..."
 msgid "Description"
 msgstr "Description"
 
+#: src/app/builder/[resumeId]/-components/mobile-builder-shell.tsx
 #: src/libs/resume/section.tsx
-#: src/routes/builder/$resumeId/-components/mobile-builder-shell.tsx
 msgid "Design"
 msgstr "Apparence"
-
-#. Destructive action button to turn off two-factor authentication
-#: src/dialogs/auth/disable-two-factor.tsx
-#: src/features/settings/authentication/components/two-factor.tsx
-msgid "Disable 2FA"
-msgstr "Désactiver la 2FA"
-
-#: src/dialogs/auth/disable-two-factor.tsx
-msgid "Disable Two-Factor Authentication"
-msgstr "Désactiver l'authentification à deux facteurs"
-
-#: src/dialogs/auth/disable-two-factor.tsx
-msgid "Disabling two-factor authentication..."
-msgstr "Désactivation de l'authentification à deux facteurs..."
-
-#. Authentication settings action to unlink a connected social login provider
-#: src/features/settings/authentication/components/social-provider.tsx
-msgid "Disconnect"
-msgstr "Déconnecter"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Discord"
-msgstr "Discord"
-
-#: src/components/ui/donation-toast.tsx
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Dismiss"
-msgstr "Rejeter"
-
-#: src/routes/_home/-sections/footer.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Documentation"
-msgstr "Documentation"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Documents sent"
 msgstr "Documents envoyés"
 
-#: src/features/auth/pages/login.tsx
-msgid "Don't have an account? <0/>"
-msgstr "Vous n'avez pas de compte ? <0/>"
-
-#: src/components/ui/donation-toast.tsx
-msgid "Donate"
-msgstr "Faire un don"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Donate to Reactive Resume"
-msgstr "Faire un don à Reactive Resume"
-
-#. Action button to download two-factor backup codes as a text file
 #. Primary action in the builder header to open resume download options
-#: src/dialogs/auth/enable-two-factor.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/export.tsx
 #: src/features/resume/export/download-dialog.tsx
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "Download"
 msgstr "Télécharger"
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Download a copy of all your data, including your profile and every resume, as a JSON file."
-msgstr "Téléchargez une copie de toutes vos données, y compris votre profil et tous vos CV, sous forme de fichier JSON."
-
 #. Primary action in the builder header to open resume download options
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Download options"
 msgstr "Options de téléchargement"
 
-#: src/features/resume/public/public-resume.tsx
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "Download PDF"
-msgstr "Télécharger le PDF"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Downloads"
-msgstr "Téléchargements"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Draft a cover letter"
-msgstr "Rédiger une lettre de motivation"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Draft a follow-up"
-msgstr "Rédiger une relance"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Drafting failed."
-msgstr "La rédaction a échoué."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Drag and drop sections here to move them between columns"
 msgstr "Glissez-déposez les sections ici pour les déplacer d'une colonne à l'autre"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Drag to reposition and use the slider to zoom before uploading."
 msgstr "Faites glisser pour repositionner et utilisez le curseur pour zoomer avant de télécharger."
 
 #. Resume card context menu action to create a copy
 #. Resume card dropdown action to create a copy
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/dashboard/resumes/-components/menus/context-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/dropdown-menu.tsx
 #: src/dialogs/resume/index.tsx
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
-#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "Duplicate"
 msgstr "Dupliquer"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Duplicate as AI Draft"
-msgstr "Dupliquer en tant que brouillon IA"
 
 #: src/dialogs/resume/index.tsx
 msgid "Duplicate Resume"
@@ -1551,14 +871,10 @@ msgstr "Duplication de votre CV..."
 msgid "Dutch"
 msgstr "Néerlandais"
 
-#: src/routes/builder/$resumeId/-components/version-history.tsx
-msgid "Earlier versions are kept; the builder's undo history is reset."
-msgstr "Les versions précédentes sont conservées ; l’historique d’annulation du constructeur est réinitialisé."
-
+#: src/app/builder/[resumeId]/-components/mobile-builder-shell.tsx
 #: src/components/input/chip-input.tsx
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
-#: src/routes/builder/$resumeId/-components/mobile-builder-shell.tsx
 msgid "Edit"
 msgstr "Modifier"
 
@@ -1576,20 +892,15 @@ msgstr "Modifier la candidature"
 msgid "Edit color {0}"
 msgstr "Modifier la couleur {0}"
 
-#. Screen reader description for the fullscreen rich-text editor dialog
-#: src/components/input/rich-input.tsx
-msgid "Edit content in fullscreen mode"
-msgstr "Modifier le contenu en mode plein écran"
-
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Edit date"
 msgstr "Modifier la date"
 
 #. Resume card context menu action to edit resume metadata
 #. Resume card dropdown action to edit resume metadata
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
-#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/dashboard/resumes/-components/menus/context-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "Edit details"
 msgstr "Modifier les détails"
 
@@ -1597,19 +908,11 @@ msgstr "Modifier les détails"
 msgid "Edit keyword"
 msgstr "Modifier le mot-clé"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Edit model"
-msgstr "Modifier le modèle"
-
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Edit note"
 msgstr "Modifier la note"
 
-#: src/features/resume/export/download-dialog.tsx
-msgid "Editable in Word, Google Docs, and Pages."
-msgstr "Modifiable dans Word, Google Docs et Pages."
-
-#: src/routes/builder/$resumeId/-sidebar/left/index.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Editing is disabled until you unlock it."
 msgstr "La modification est désactivée tant que vous ne l'avez pas déverrouillée."
 
@@ -1623,47 +926,27 @@ msgstr "Modification du mot-clé..."
 msgid "Education"
 msgstr "Formation"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
+#. Import source option for current JSON format
+#: src/dialogs/resume/import.tsx
+msgid "Elevate CV (JSON)"
+msgstr ""
+
+#. Import source option for legacy v4 JSON format
+#: src/dialogs/resume/import.tsx
+msgid "Elevate CV v4 (JSON)"
+msgstr ""
+
+#: src/dialogs/resume/import.tsx
+msgid "Elevate CV v4 imports are no longer supported."
+msgstr ""
+
+#: src/app/builder/[resumeId]/-sidebar/left/sections/basics.tsx
 msgid "Email"
 msgstr "Email"
 
-#. Label for email input on forgot-password form
-#. Label for email input on registration form
-#. Label for login identifier input that accepts email or username
-#: src/features/auth/pages/forgot-password.tsx
-#: src/features/auth/pages/login.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/settings/pages/profile.tsx
-msgid "Email Address"
-msgstr "Adresse e-mail"
-
-#: src/features/settings/pages/profile.tsx
-msgid "Email delivery isn't configured on this instance, so verification is disabled."
-msgstr "La distribution des e-mails n'est pas configurée sur cette instance, la vérification est donc désactivée."
-
-#: src/features/settings/authentication/components/two-factor.tsx
-msgid "Enable 2FA"
-msgstr "Activer 2FA"
-
-#: src/routes/builder/$resumeId/-sidebar/left/index.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "Enable editing"
 msgstr "Activer la modification"
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enable Two-Factor Authentication"
-msgstr "Activer l'authentification à deux facteurs"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Enabled"
-msgstr "Activé"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Enabling password protection..."
-msgstr "Activation de la protection par mot de passe..."
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enabling two-factor authentication…"
-msgstr "Activation de l'authentification à deux facteurs…"
 
 #: src/libs/locale.ts
 msgid "English"
@@ -1673,57 +956,17 @@ msgstr "Anglais"
 msgid "English (United Kingdom)"
 msgstr "Anglais (Royaume-Uni)"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Enhance the security of your account with additional layers of protection."
-msgstr "Améliorez la sécurité de votre compte avec des niveaux de protection supplémentaires."
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Enter a name for your passkey."
-msgstr "Entrez un nom pour votre mot de passe."
-
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Enter one of your saved backup codes to access your account"
-msgstr "Saisissez l'un des codes de secours que vous avez enregistrés pour accéder à votre compte"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom-fields.tsx
 msgid "Enter the URL to link to"
 msgstr "Entrez l'URL vers laquelle rediriger"
-
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Enter the verification code from your authenticator app"
-msgstr "Entrer le code de vérification de votre application d'authentification"
-
-#: src/dialogs/auth/change-password.tsx
-msgid "Enter your current password and a new password to update your account."
-msgstr "Saisissez votre mot de passe actuel et un nouveau mot de passe pour mettre à jour votre compte."
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Enter your password to confirm setting up two-factor authentication. When enabled, you'll need to enter a code from your authenticator app every time you log in."
-msgstr "Saisissez votre mot de passe pour confirmer la configuration de l'authentification à deux facteurs. Lorsque cette option est activée, vous devez saisir un code à partir de votre application d'authentification à chaque fois que vous vous connectez."
-
-#: src/dialogs/auth/disable-two-factor.tsx
-msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
-msgstr "Saisissez votre mot de passe pour désactiver l'authentification à deux facteurs. Votre compte sera moins sécurisé si l'authentification à deux facteurs n'est pas activée."
 
 #: src/features/resume/stylesheet/status.tsx
 msgid "Error"
 msgstr "Erreur"
 
-#: src/routes/_home/-sections/donate.tsx
-msgid "Every contribution, big or small, makes a huge difference to the project.<0/>Thank you for your support!"
-msgstr "Chaque contribution, petite ou grande, fait une énorme différence pour le projet.<0/>Merci pour votre soutien !"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Everything you need to create, customize, and share professional resumes. Built with privacy in mind, powered by open source, and completely free forever."
-msgstr "Tout ce dont vous avez besoin pour créer, personnaliser et partager des CV professionnels. Construit dans le respect de la vie privée, propulsé par l'open source, et entièrement gratuit pour toujours."
-
 #: src/features/resume/stylesheet/toolbar.tsx
 msgid "Exit focus mode"
 msgstr "Quitter le mode de mise au point"
-
-#: src/components/input/rich-input.tsx
-msgid "Exit Fullscreen"
-msgstr "Quitter le mode plein écran"
 
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
@@ -1731,252 +974,80 @@ msgstr "Quitter le mode plein écran"
 msgid "Experience"
 msgstr "Expérience"
 
-#: src/dialogs/api-key/create.tsx
-msgid "Expires in"
-msgstr "Expire dans"
-
-#. placeholder {0}: key.expiresAt?.toLocaleDateString()
-#: src/features/settings/pages/api-keys.tsx
-msgid "Expires on {0}"
-msgstr "Expire le {0}"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Explore our diverse selection of templates, each designed to fit different styles, professions, and personalities. Reactive Resume currently offers 12 templates, with more on the way."
-msgstr "Explorez notre sélection variée de modèles, chacun conçu pour s'adapter à différents styles, professions et personnalités. Reactive Resume propose actuellement 12 modèles, et d'autres sont en cours d'élaboration."
-
-#: src/features/settings/pages/api-keys.tsx
-msgid "Explore the API documentation to learn how to integrate Reactive Resume with your applications. Find detailed endpoints, request examples, and authentication methods."
-msgstr "Explorez la documentation de l'API pour apprendre à intégrer Reactive Resume à vos applications. Vous y trouverez des points de terminaison détaillés, des exemples de demandes et des méthodes d'authentification."
-
 #: src/libs/resume/section.tsx
 msgid "Export"
 msgstr "Exporter"
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Export my data"
-msgstr "Exporter mes données"
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Export all data"
+msgstr ""
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Export PNG"
 msgstr "Exporter en PNG"
 
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Export your data as a backup or import an existing backup."
+msgstr ""
+
 #: src/features/resume/export/download-dialog.tsx
 msgid "Export your resume or cover letter in the format you need."
 msgstr "Exportez votre CV ou votre lettre de motivation dans le format souhaité."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Export your resume to PDF instantly, without any waiting or delays."
-msgstr "Exportez instantanément votre CV au format PDF, sans attente ni délai."
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Exported pipeline-flow.png"
 msgstr "pipeline-flow.png exporté"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Failed to analyze resume."
-msgstr "Échec de l'analyse du curriculum vitae."
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Failed to delete resume."
+msgstr ""
 
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "Failed to archive thread."
-msgstr "Impossible d'archiver la discussion."
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Failed to duplicate resume."
+msgstr ""
 
-#. Fallback toast when creating an API key fails
-#: src/dialogs/api-key/create.tsx
-msgid "Failed to create API key. Please try again."
-msgstr "La création de la clé API a échoué. Veuillez réessayer."
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Failed to export data."
+msgstr ""
 
-#. Fallback toast when account registration fails without a server error message
-#: src/features/auth/pages/register.tsx
-msgid "Failed to create your account. Please try again."
-msgstr "La création de votre compte a échoué. Veuillez réessayer."
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Failed to import data."
+msgstr ""
 
-#. Fallback toast when deleting a passkey fails
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Failed to delete passkey. Please try again."
-msgstr "Échec de la suppression de la clé d'accès. Veuillez réessayer."
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Failed to toggle resume lock."
+msgstr ""
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Failed to delete provider."
-msgstr "Impossible de supprimer le fournisseur."
-
-#. Fallback toast when deleting an API key fails
-#: src/features/settings/pages/api-keys.tsx
-msgid "Failed to delete the API key. Please try again."
-msgstr "Échec de la suppression de la clé API. Veuillez réessayer."
-
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "Failed to delete thread."
-msgstr "Impossible de supprimer la discussion."
-
-#. Fallback toast when account deletion fails
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Failed to delete your account. Please try again."
-msgstr "La suppression de votre compte a échoué. Veuillez réessayer."
-
-#. Fallback toast when disabling two-factor authentication fails
-#: src/dialogs/auth/disable-two-factor.tsx
-msgid "Failed to disable two-factor authentication. Please try again."
-msgstr "Échec de la désactivation de l'authentification à deux facteurs. Veuillez réessayer."
-
-#. Fallback toast when enabling two-factor authentication fails
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Failed to enable two-factor authentication. Please try again."
-msgstr "Échec de l'activation de l'authentification à deux facteurs. Veuillez réessayer."
-
-#. Fallback toast when data export fails
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Failed to export your data. Please try again."
-msgstr "L'exportation de vos données a échoué. Veuillez réessayer."
-
-#. Fallback toast when linking a social authentication provider fails
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Failed to link provider. Please try again."
-msgstr "Le lien avec le fournisseur n'a pas été établi. Veuillez réessayer."
-
-#. Fallback toast when passkey registration fails
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Failed to register passkey. Please try again."
-msgstr "Échec de l'enregistrement de la clé d'accès. Veuillez réessayer."
-
-#. Fallback toast when renaming a passkey fails
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Failed to rename passkey. Please try again."
-msgstr "Échec du renommage de la clé d'accès. Veuillez réessayer."
-
-#. Fallback toast when requesting email change confirmation fails
-#: src/features/settings/pages/profile.tsx
-msgid "Failed to request email change. Please try again."
-msgstr "La demande de changement d'adresse électronique a échoué. Veuillez réessayer."
-
-#. Fallback toast when resending account verification email fails
-#: src/features/settings/pages/profile.tsx
-msgid "Failed to resend verification email. Please try again."
-msgstr "L'envoi de l'email de vérification a échoué. Veuillez réessayer."
-
-#. Fallback toast when resetting password fails and no backend message is available
-#: src/features/auth/pages/reset-password.tsx
-msgid "Failed to reset your password. Please try again."
-msgstr "La réinitialisation de votre mot de passe a échoué. Veuillez réessayer."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Failed to save AI provider."
-msgstr "Impossible de sauver le fournisseur d'IA."
-
-#. Fallback toast when requesting password reset email fails without backend message
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Failed to send password reset email. Please try again."
-msgstr "L'envoi de l'e-mail de réinitialisation du mot de passe a échoué. Veuillez réessayer."
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Failed to setup two-factor authentication."
-msgstr "Échec de la configuration de l'authentification à deux facteurs."
-
-#. Fallback toast when sign-in fails and no server error message is available
-#. Fallback toast when sign-in fails without an error message
-#: src/features/auth/components/social-auth.tsx
-#: src/features/auth/pages/login.tsx
-msgid "Failed to sign in. Please try again."
-msgstr "Échec de la connexion. Veuillez réessayer."
-
-#. Fallback toast when signing out fails
-#: src/features/user/dropdown-menu.tsx
-msgid "Failed to sign out. Please try again."
-msgstr "Échec de la déconnexion. Veuillez réessayer."
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Failed to start agent thread."
-msgstr "Échec du démarrage du thread de l'agent."
-
-#: src/routes/builder/$resumeId/-components/ai-assistant.tsx
-msgid "Failed to start the AI assistant."
-msgstr "Impossible de démarrer l'assistant IA."
-
-#. Fallback toast when unlinking a social authentication provider fails
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Failed to unlink provider. Please try again."
-msgstr "Échec de la déconnexion du fournisseur. Veuillez réessayer."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Failed to update provider."
-msgstr "Impossible de mettre à jour le fournisseur."
-
-#. Fallback toast when changing account password fails
-#: src/dialogs/auth/change-password.tsx
-msgid "Failed to update your password. Please try again."
-msgstr "La mise à jour de votre mot de passe a échoué. Veuillez réessayer."
-
-#. Fallback toast when updating profile details fails
-#: src/features/settings/pages/profile.tsx
-msgid "Failed to update your profile. Please try again."
-msgstr "La mise à jour de votre profil a échoué. Veuillez réessayer."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Failed to upload attachment."
-msgstr "Échec du chargement de la pièce jointe."
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
+msgid "Failed to unlock resume."
+msgstr ""
 
 #. Fallback toast when uploading profile picture for resume fails
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Failed to upload picture. Please try again."
 msgstr "Le téléchargement de l'image a échoué. Veuillez réessayer."
-
-#. Fallback toast when resume password verification fails unexpectedly
-#: src/features/auth/pages/resume-password.tsx
-msgid "Failed to verify the password. Please try again."
-msgstr "La vérification du mot de passe a échoué. Veuillez réessayer."
-
-#. Fallback toast when verifying a backup two-factor authentication code fails
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Failed to verify your backup code. Please try again."
-msgstr "La vérification de votre code de sauvegarde a échoué. Veuillez réessayer."
-
-#. Fallback toast when verifying a two-factor authentication code fails
-#. Fallback toast when verifying two-factor setup code fails
-#: src/dialogs/auth/enable-two-factor.tsx
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Failed to verify your code. Please try again."
-msgstr "La vérification de votre code a échoué. Veuillez réessayer."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Features"
-msgstr "Fonctionnalités"
 
 #: src/dialogs/resume/import.tsx
 msgid "File"
 msgstr "Déposer"
 
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Filled in what we could from the posting."
-msgstr "Nous avons rempli ce que nous pouvions à partir de l'offre."
-
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "Filter by"
 msgstr "Filtrer par"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Filter by tags"
 msgstr "Filtrer par étiquettes"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Find weak bullets and rewrite them with stronger outcomes, numbers, scope, and sharper verbs."
-msgstr "Repérez les points faibles et reformulez-les avec des résultats, des chiffres, une portée et des verbes plus percutants."
 
 #: src/libs/locale.ts
 msgid "Finnish"
 msgstr "Finnois"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Fireworks"
-msgstr "Feux d'artifice"
-
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Fit to view"
 msgstr "Ajuster à la vue"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Flexibility"
-msgstr "Flexibilité"
 
 #: src/dialogs/resume/sections/language.tsx
 msgid "Fluency"
@@ -1990,52 +1061,31 @@ msgstr "Relance"
 msgid "Follow-up date"
 msgstr "Date de relance"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Follow-up draft"
-msgstr "Brouillon de relance"
-
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Follow-up note"
 msgstr "Note de relance"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgid "Font Family"
 msgstr "Famille de police"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgid "Font Size"
 msgstr "Taille de la police"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgid "Font Weight"
 msgstr "Poids de la police"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgid "Font Weights"
 msgstr "Graisses de police"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "For a secure and distraction-free experience."
-msgstr "Pour une expérience sûre et sans distraction."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/notes.tsx
 msgid "For example, information regarding which companies you sent this resume to or the links to the job descriptions can be noted down here."
 msgstr "Par exemple, des informations sur les entreprises auxquelles vous avez envoyé ce CV ou les liens vers les descriptions de poste peuvent être notées ici."
 
-#: src/dialogs/api-key/create.tsx
-msgid "For security reasons, this key will only be displayed once."
-msgstr "Pour des raisons de sécurité, cette clé ne sera affichée qu'une seule fois."
-
-#. Link label to password reset page from login form
-#: src/features/auth/pages/login.tsx
-msgid "Forgot Password?"
-msgstr "Mot de passe oublié ?"
-
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Forgot your password?"
-msgstr "Vous avez oublié votre mot de passe ?"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgctxt "Page Format (A4, Letter, Free-form)"
 msgid "Format"
 msgstr "Format"
@@ -2044,11 +1094,7 @@ msgstr "Format"
 msgid "Format stylesheet"
 msgstr "Feuille de style de format"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Free"
-msgstr "Gratuit"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Free-form"
 msgstr "Forme libre"
 
@@ -2056,31 +1102,14 @@ msgstr "Forme libre"
 msgid "French"
 msgstr "Français"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "From your resume and the posting"
-msgstr "Depuis votre CV et l'offre"
-
 #: src/features/resume/export/download-dialog.tsx
 msgid "Full resume data for backup or import."
 msgstr "Données complètes du CV pour sauvegarde ou importation."
 
 #. Layout editor toggle label that makes a page single-column
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Full Width"
 msgstr "Pleine largeur"
-
-#: src/components/input/rich-input.tsx
-msgid "Fullscreen"
-msgstr "Plein écran"
-
-#. Screen reader title for the fullscreen rich-text editor dialog
-#: src/components/input/rich-input.tsx
-msgid "Fullscreen Editor"
-msgstr "Éditeur plein écran"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Gaps:"
-msgstr "Lacunes :"
 
 #: src/dialogs/resume/index.tsx
 msgid "Generate a random name"
@@ -2090,64 +1119,22 @@ msgstr "Générer un nom aléatoire"
 msgid "German"
 msgstr "Allemand"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get a review of your resume with an overall score, strengths, and actionable suggestions."
-msgstr "Obtenez un examen de votre CV avec une note globale, des points forts et des suggestions concrètes."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Get an in-depth AI-powered review of your resume with an overall score, key strengths, and practical suggestions. To activate this feature, please update your AI settings."
-msgstr "Obtenez un examen approfondi de votre CV par l'IA, avec une note globale, des points forts et des suggestions pratiques. Pour activer cette fonctionnalité, veuillez mettre à jour vos paramètres d'intelligence artificielle."
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Get Started"
-msgstr "Pour commencer"
-
-#. Authentication provider display name in account settings
-#. Brand name label for GitHub social sign-in button
-#: src/features/auth/components/social-auth.tsx
-#: src/features/settings/authentication/components/hooks.tsx
-#: src/routes/_home/-sections/footer.tsx
-msgid "GitHub"
-msgstr "GitHub"
-
-#. Secondary navigation button on backup-code verification screen
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Go Back"
-msgstr "Revenir en arrière"
-
 #: src/components/layout/not-found-screen.tsx
 msgid "Go home"
 msgstr "Rentrez chez vous"
 
-#: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
-#: src/routes/_home/-sections/header.tsx
 msgid "Go to dashboard"
 msgstr "Aller au tableau de bord"
 
 #. Accessible label for button navigating from builder to resumes dashboard
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Go to resumes dashboard"
 msgstr "Accéder au tableau de bord des CV"
 
 #: src/features/command-palette/pages/navigation.tsx
 msgid "Go to…"
 msgstr "Allez à…"
-
-#. Authentication provider display name in account settings
-#. Brand name label for Google social sign-in button
-#: src/features/auth/components/social-auth.tsx
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Google"
-msgstr "Google"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Google Gemini"
-msgstr "Google Gemini"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "gpt-4.1"
-msgstr "gpt-4.1"
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "Grade"
@@ -2157,58 +1144,22 @@ msgstr "Note"
 msgid "Greek"
 msgstr "Grec"
 
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "Grid"
 msgstr "Grille"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Groq"
-msgstr "Groq"
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Grow the Team"
-msgstr "Faire grandir l'équipe"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgctxt "Headings or Titles (H1, H2, H3, H4, H5, H6)"
 msgid "Heading"
 msgstr "Titre"
 
-#: src/components/input/rich-input.tsx
-msgid "Heading 1"
-msgstr "Titre 1"
-
-#: src/components/input/rich-input.tsx
-msgid "Heading 2"
-msgstr "Titre 2"
-
-#: src/components/input/rich-input.tsx
-msgid "Heading 3"
-msgstr "Titre 3"
-
-#: src/components/input/rich-input.tsx
-msgid "Heading 4"
-msgstr "Titre 4"
-
-#: src/components/input/rich-input.tsx
-msgid "Heading 5"
-msgstr "Titre 5"
-
-#: src/components/input/rich-input.tsx
-msgid "Heading 6"
-msgstr "Titre 6"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/basics.tsx
 msgid "Headline"
 msgstr "Titre professionnel"
 
 #: src/libs/locale.ts
 msgid "Hebrew"
 msgstr "Hébreu"
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Help me bring more experienced contributors on board, reducing the burden on a single maintainer and accelerating development."
-msgstr "Aidez-moi à intégrer des contributeurs plus expérimentés, ce qui réduira la charge d'un seul responsable et accélérera le développement."
 
 #: src/features/settings/pages/preferences.tsx
 msgid "Help translate the app to your language"
@@ -2218,68 +1169,33 @@ msgstr "Aidez-nous à traduire l'application dans votre langue"
 msgid "Here's a range of resume templates for different professions and personalities. Whether you prefer modern or classic, bold or simple, there is a design to match you. Look through the options below and choose a template that fits your style."
 msgstr "Voici une série de modèles de CV pour différentes professions et personnalités. Que vous préfériez le moderne ou le classique, l'audacieux ou le simple, il y a un modèle qui vous correspond. Consultez les options ci-dessous et choisissez un modèle qui correspond à votre style."
 
-#: src/dialogs/api-key/create.tsx
-msgid "Here's your new API key"
-msgstr "Voici votre nouvelle clé API"
-
 #: src/components/level/combobox.tsx
 #: src/dialogs/resume/sections/language.tsx
 #: src/dialogs/resume/sections/skill.tsx
 msgid "Hidden"
 msgstr "Masqué"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Hide"
 msgstr "Masquer"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Hide Icons"
 msgstr "Masquer les icônes"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Hide Link Underline"
 msgstr "Masquer le lien Souligner"
 
-#. Accessible label for button that hides password in registration form
-#. Accessible label for button that hides password in reset-password form
-#. Accessible label for button that hides password on protected resume screen
-#. Accessible label for button that hides the password in login form
-#. Accessible label for toggle button that hides the visible current password
-#. Accessible label for toggle button that hides the visible new password
-#. Accessible label for toggle button that hides the visible password in two-factor disable dialog
-#. Accessible label for toggle button that hides the visible password in two-factor setup
-#: src/dialogs/auth/change-password.tsx
-#: src/dialogs/auth/disable-two-factor.tsx
-#: src/dialogs/auth/enable-two-factor.tsx
-#: src/features/auth/pages/login.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/auth/pages/reset-password.tsx
-#: src/features/auth/pages/resume-password.tsx
-msgid "Hide password"
-msgstr "Cacher le mot de passe"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Hide picture"
 msgstr "Masquer l'image"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Hide Section Icons"
 msgstr "Masquer les icônes de section"
-
-#. Impact severity label in resume analysis suggestion card
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "High"
-msgstr "Haut"
-
-#: src/components/input/rich-input.tsx
-msgid "Highlight"
-msgstr "Mettre en surbrillance"
-
-#: src/components/input/rich-input.tsx
-msgid "Highlight Color"
-msgstr "Couleur de surbrillance"
 
 #: src/libs/locale.ts
 msgid "Hindi"
@@ -2289,37 +1205,17 @@ msgstr "Hindi"
 msgid "Home"
 msgstr "Accueil"
 
-#: src/routes/_home/-sections/faq.tsx
-msgid "How do I share my resume?"
-msgstr "Comment partager mon CV ?"
-
-#: src/features/settings/pages/api-keys.tsx
-msgid "How do I use the API?"
-msgstr "Comment utiliser l'API ?"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "How is my data protected?"
-msgstr "Comment mes données sont-elles protégées ?"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "https://gateway.example.com/v1"
-msgstr "https://gateway.example.com/v1"
-
 #: src/libs/locale.ts
 msgid "Hungarian"
 msgstr "Hongrois"
 
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 #: src/components/level/combobox.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Icon"
 msgstr "Icône"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Identify gaps for an applicant tracking system and apply only high-confidence keyword improvements."
-msgstr "Identifiez les lacunes d'un système de suivi des candidatures et n'appliquez que les améliorations de mots clés à forte probabilité."
-
+#: src/app/dashboard/resumes/page.client.tsx
 #: src/dialogs/resume/import.tsx
-#: src/routes/dashboard/resumes/index.tsx
 msgid "Import"
 msgstr "Importer"
 
@@ -2328,33 +1224,36 @@ msgstr "Importer"
 msgid "Import {0}"
 msgstr "Importer {0}"
 
+#: src/app/dashboard/resumes/-components/cards/import-card.tsx
+#: src/app/dashboard/resumes/-components/list-view.tsx
 #: src/dialogs/resume/import.tsx
-#: src/routes/dashboard/resumes/-components/cards/import-card.tsx
-#: src/routes/dashboard/resumes/-components/list-view.tsx
 msgid "Import an existing resume"
 msgstr "Importer un CV existant"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Import CSV"
 msgstr "Importer un CSV"
+
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Import data"
+msgstr ""
 
 #: src/features/applications/components/import-applications-sheet.tsx
 msgid "Import failed. Check the CSV and try again."
 msgstr "L'importation a échoué. Vérifiez le CSV et réessayez."
 
+#: src/app/dashboard/applications/page.client.tsx
 #: src/features/applications/components/import-applications-sheet.tsx
-#: src/routes/dashboard/applications/index.tsx
 msgid "Import from CSV"
 msgstr "Importer depuis un CSV"
 
-#. placeholder {0}: result.imported
-#: src/features/applications/components/import-applications-sheet.tsx
-msgid "Imported {0} application(s)."
-msgstr "{0} candidature(s) importée(s)."
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+msgid "Import from Master CV"
+msgstr ""
 
-#: src/dialogs/resume/import.tsx
-msgid "Importing from PDF or Word requires a connected AI provider."
-msgstr "L'importation à partir de fichiers PDF ou Word nécessite un fournisseur d'IA connecté."
+#: src/features/applications/components/import-applications-sheet.tsx
+msgid "Imported {importedCount} application(s)."
+msgstr ""
 
 #: src/dialogs/resume/import.tsx
 msgid "Importing your resume..."
@@ -2368,57 +1267,24 @@ msgstr "Importer…"
 msgid "Include resume header"
 msgstr "Inclure l’en-tête du CV"
 
-#: src/components/input/rich-input.tsx
-msgid "Increase indent"
-msgstr "Augmenter l'indentation"
-
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "Increase zoom"
-msgstr "Augmenter le zoom"
-
 #: src/libs/locale.ts
 msgid "Indonesian"
 msgstr "Indonésien"
 
+#: src/app/builder/[resumeId]/-sidebar/right/sections/information.tsx
 #: src/libs/resume/section.tsx
 msgid "Information"
 msgstr "Information"
 
-#: src/components/input/rich-input.tsx
-msgid "Inline Code"
-msgstr "Code en ligne"
-
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Insights"
 msgstr "Aperçus"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Instant Generation"
-msgstr "Génération instantanée"
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/settings/integrations/route.tsx
-msgid "Integrations"
-msgstr "Intégrations"
 
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
 #: src/libs/resume/section.tsx
 msgid "Interests"
 msgstr "Centres d'intérêt"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Invalid AI provider configuration."
-msgstr "Configuration du fournisseur d'IA invalide."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Is Reactive Resume available in multiple languages?"
-msgstr "Reactive Resume est-il disponible en plusieurs langues ?"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume est-il vraiment gratuit ?"
 
 #: src/dialogs/resume/sections/certification.tsx
 msgid "Issuer"
@@ -2427,10 +1293,6 @@ msgstr "Émetteur"
 #: src/libs/locale.ts
 msgid "Italian"
 msgstr "Italien"
-
-#: src/components/input/rich-input.tsx
-msgid "Italic"
-msgstr "Italique"
 
 #: src/libs/locale.ts
 msgid "Japanese"
@@ -2456,52 +1318,14 @@ msgstr "Pipeline de recherche d'emploi"
 msgid "Jobs"
 msgstr "Emplois"
 
-#. Example full name placeholder on profile settings form
-#. Example full name placeholder on registration form
-#: src/features/auth/pages/register.tsx
-#: src/features/settings/pages/profile.tsx
-msgid "John Doe"
-msgstr "Jean Dupont"
-
-#. Example username placeholder on profile settings form
-#. Example username placeholder on registration form
-#: src/features/auth/pages/register.tsx
-#: src/features/settings/pages/profile.tsx
-msgid "john.doe"
-msgstr "John.doe"
-
-#. Example email placeholder for login identifier field
-#. Example email placeholder on forgot-password form
-#. Example email placeholder on profile settings form
-#. Example email placeholder on registration form
-#: src/features/auth/pages/forgot-password.tsx
-#: src/features/auth/pages/login.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/settings/pages/profile.tsx
-msgid "john.doe@example.com"
-msgstr "john.doe@example.com"
-
-#. Import source option for standard JSON Resume format
-#: src/dialogs/resume/import.tsx
-msgid "JSON Resume"
-msgstr "CV JSON"
-
-#: src/components/input/rich-input.tsx
-msgid "Justify Align"
-msgstr "Alignement justifié"
-
 #: src/libs/locale.ts
 msgid "Kannada"
 msgstr "Kannada"
 
 #. Layout editor toggle that prevents a section from splitting across pages
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Keep together"
 msgstr "Restez ensemble"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Key"
-msgstr "Clé"
 
 #: src/dialogs/resume/sections/interest.tsx
 #: src/dialogs/resume/sections/skill.tsx
@@ -2519,21 +1343,19 @@ msgstr "Coréen"
 #. Short field label for custom display text associated with a URL
 #: src/components/input/url-input.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
-#: src/features/settings/integrations/components/ai-section.tsx
 msgid "Label"
 msgstr "Libellé"
 
 #. Preset button for setting picture aspect ratio to landscape orientation
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Landscape"
 msgstr "Paysage"
 
-#. Menu item that opens language selection submenu
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
+#: src/app/dashboard/settings/page.client.tsx
 #: src/dialogs/resume/sections/language.tsx
 #: src/features/command-palette/pages/preferences/language.tsx
 #: src/features/settings/pages/preferences.tsx
-#: src/features/user/dropdown-menu.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Language"
 msgstr "Langue"
 
@@ -2543,32 +1365,18 @@ msgstr "Langue"
 msgid "Languages"
 msgstr "Langues"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Last analyzed on {updatedAtLabel}"
-msgstr "Dernière analyse le {updatedAtLabel}"
-
-#. placeholder {0}: statistics.lastDownloadedAt.toDateString()
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Last downloaded on {0}"
-msgstr "Dernier téléchargement le {0}"
-
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Last updated"
 msgstr "Dernière mise à jour"
 
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "Last Updated"
 msgstr "Dernière mise à jour"
 
-#: src/routes/dashboard/resumes/-components/cards/resume-card.tsx
-#: src/routes/dashboard/resumes/-components/list-view.tsx
+#: src/app/dashboard/resumes/-components/cards/resume-card.tsx
+#: src/app/dashboard/resumes/-components/list-view.tsx
 msgid "Last updated on {updatedAt}"
 msgstr "Dernière modification le {updatedAt}"
-
-#. placeholder {0}: statistics.lastViewedAt.toDateString()
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Last viewed on {0}"
-msgstr "Dernière consultation le {0}"
 
 #: src/libs/locale.ts
 msgid "Latvian"
@@ -2578,33 +1386,21 @@ msgstr "Letton"
 msgid "Layout"
 msgstr "Mise en page"
 
-#: src/routes/_home/-sections/hero.tsx
-msgid "Learn More"
-msgstr "En savoir plus"
-
 #: src/hooks/use-form-blocker.tsx
 msgid "Leave"
 msgstr "Quitter"
 
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Leave empty to reset the title to the original."
 msgstr "Laissez le champ vide pour rétablir le titre d'origine."
 
-#: src/components/input/rich-input.tsx
-msgid "Left Align"
-msgstr "Aligné à gauche"
-
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Let AI read the posting and fill the fields below."
-msgstr "Laissez l'AI lire l'offre et remplir les champs ci-dessous."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Letter"
 msgstr "Lettre"
 
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 #: src/dialogs/resume/sections/language.tsx
 #: src/dialogs/resume/sections/skill.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Level"
 msgstr "Niveau"
 
@@ -2613,12 +1409,6 @@ msgstr "Niveau"
 msgid "Level {level} of 5"
 msgstr "Niveau {level} sur 5"
 
-#: src/components/ui/copyright.tsx
-msgid "Licensed under <0>MIT</0>."
-msgstr "Sous licence <0>MIT</0>."
-
-#. Appearance theme option for light mode
-#: src/features/user/dropdown-menu.tsx
 #: src/libs/theme.ts
 msgid "Light"
 msgstr "Clair"
@@ -2633,43 +1423,27 @@ msgstr "Thème clair"
 msgid "Line {0}, column {1}"
 msgstr "Ligne {0}, colonne {1}"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/typography.tsx
 msgid "Line Height"
 msgstr "Hauteur de ligne"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "Lier un Reactive Resume (recommandé)"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Link a resume and add a job description (Edit) to score your fit and tailor a copy."
-msgstr "Liez un CV et ajoutez une description de poste (Modifier) pour évaluer votre adéquation et adapter une copie."
+msgid "Link a Elevate CV (recommended)"
+msgstr ""
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Linked Reactive Resume"
 msgstr "Reactive Resume lié"
-
-#. Authentication provider display name in account settings
-#. Brand name label for LinkedIn social sign-in button
-#: src/features/auth/components/social-auth.tsx
-#: src/features/settings/authentication/components/hooks.tsx
-#: src/routes/_home/-sections/footer.tsx
-msgid "LinkedIn"
-msgstr "LinkedIn"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "LinkedIn, Referral…"
 msgstr "LinkedIn, recommandation…"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Linking a Reactive Resume enables AI match scoring and tailoring."
-msgstr "Lier un Reactive Resume active le score de correspondance par IA et l'adaptation."
+msgid "Linking a Elevate CV enables AI match scoring and tailoring."
+msgstr ""
 
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Linking your {providerName} account..."
-msgstr "Liaison de votre compte {providerName}..."
-
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "List"
 msgstr "Liste"
 
@@ -2677,81 +1451,27 @@ msgstr "Liste"
 msgid "Lithuanian"
 msgstr "Lithuanien"
 
-#: src/dialogs/resume/import.tsx
-msgid "Loading AI providers. Please try again in a moment."
-msgstr "Chargement des fournisseurs d'IA. Veuillez réessayer dans un instant."
-
-#: src/features/command-palette/pages/resumes.tsx
-msgid "Loading applications…"
-msgstr "Chargement des applications…"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Loading providers…"
-msgstr "Chargement des fournisseurs…"
-
-#: src/features/command-palette/pages/resumes.tsx
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Loading resumes…"
-msgstr "Le chargement reprend…"
-
-#: src/features/command-palette/pages/resumes.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "Loading threads…"
-msgstr "Chargement des threads…"
-
-#: src/routes/builder/$resumeId/-components/version-history.tsx
-msgid "Loading…"
-msgstr "Chargement…"
-
+#: src/app/builder/[resumeId]/-sidebar/left/sections/basics.tsx
 #: src/dialogs/resume/sections/education.tsx
 #: src/dialogs/resume/sections/experience.tsx
 #: src/dialogs/resume/sections/volunteer.tsx
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/applications/components/table-view.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
 msgid "Location"
 msgstr "Lieu"
 
 #. Resume card context menu action to prevent edits
 #. Resume card dropdown action to prevent edits
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
-#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/dashboard/resumes/-components/menus/context-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "Lock"
 msgstr "Verrouiller"
 
-#. User menu action to sign out of current account
-#: src/features/user/dropdown-menu.tsx
-msgid "Logout"
-msgstr "Déconnexion"
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Long-term Sustainability"
-msgstr "Durabilité à long terme"
-
-#. Link to backup-code verification flow when authenticator app is unavailable
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Lost access to your authenticator?"
-msgstr "Vous avez perdu l'accès à votre authentificateur ?"
-
-#. Impact severity label in resume analysis suggestion card
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Low"
-msgstr "Faible"
-
 #. Layout editor column label for the primary content area
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Main"
 msgstr "Principal"
-
-#: src/routes/_home/-sections/header.tsx
-msgid "Main navigation"
-msgstr "Navigation principale"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Make the experience section more results-oriented and remove vague responsibilities."
-msgstr "Rendez la section relative à l'expérience plus axée sur les résultats et supprimez les responsabilités vagues."
 
 #: src/libs/locale.ts
 msgid "Malay"
@@ -2761,15 +1481,19 @@ msgstr "Malaisien"
 msgid "Malayalam"
 msgstr "Malayalam"
 
+#: src/app/dashboard/settings/page.client.tsx
+msgid "Manage your app preferences and data portability."
+msgstr ""
+
 #: src/libs/locale.ts
 msgid "Marathi"
 msgstr "Marathi"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Margin (Horizontal)"
 msgstr "Marge (horizontale)"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Margin (Vertical)"
 msgstr "Marge (verticale)"
 
@@ -2777,34 +1501,11 @@ msgstr "Marge (verticale)"
 msgid "Mark rejected"
 msgstr "Marquer comme rejetée"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Match scoring failed."
-msgstr "L'évaluation de l'adéquation a échoué."
+#: src/app/dashboard/layout.tsx
+msgid "Master CV"
+msgstr ""
 
-#. Impact severity label in resume analysis suggestion card
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Medium"
-msgstr "Moyen"
-
-#. File format label in import source selector
-#. File format label in import source selector
-#: src/dialogs/resume/import.tsx
-msgid "Microsoft Word"
-msgstr "Microsoft Word"
-
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "Missing working resume"
-msgstr "CV professionnel manquant"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Mistral AI"
-msgstr "Mistral IA"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Model"
-msgstr "Modèle"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Move section to another column or page"
 msgstr "Déplacer la section vers une autre colonne ou page"
 
@@ -2812,10 +1513,10 @@ msgstr "Déplacer la section vers une autre colonne ou page"
 msgid "Move stage"
 msgstr "Changer d'étape"
 
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Move to"
 msgstr "Déplacer vers"
 
@@ -2823,27 +1524,19 @@ msgstr "Déplacer vers"
 msgid "Moved to"
 msgstr "Déplacé vers"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Multilingual"
-msgstr "Multilingue"
-
 #. Placeholder text for custom link URL field in resume builder
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom-fields.tsx
 msgid "Must start with https://"
 msgstr "Doit commencer par https://"
 
-#. Label for full name input on registration form
-#: src/dialogs/api-key/create.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/basics.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 #: src/dialogs/resume/index.tsx
 #: src/dialogs/resume/sections/interest.tsx
 #: src/dialogs/resume/sections/project.tsx
 #: src/dialogs/resume/sections/reference.tsx
 #: src/dialogs/resume/sections/skill.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/settings/pages/profile.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
-#: src/routes/dashboard/resumes/index.tsx
 msgid "Name"
 msgstr "Nom"
 
@@ -2860,26 +1553,12 @@ msgstr "Réseau"
 msgid "New Application"
 msgstr "Nouvelle demande"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "New features are constantly being added and improved, so be sure to check back often."
-msgstr "De nouvelles fonctionnalités sont constamment ajoutées et améliorées, alors assurez-vous de vérifier régulièrement."
-
-#: src/components/input/rich-input.tsx
-msgid "New Line"
-msgstr "Nouvelle ligne"
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "New Page"
 msgstr "Nouvelle page"
 
-#. Label for new password input on reset-password form
-#: src/dialogs/auth/change-password.tsx
-#: src/features/auth/pages/reset-password.tsx
-msgid "New Password"
-msgstr "Nouveau mot de passe"
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
 msgid "New Section"
 msgstr "Nouvelle section"
 
@@ -2887,21 +1566,7 @@ msgstr "Nouvelle section"
 msgid "New tag…"
 msgstr "Nouvelle étiquette…"
 
-#: src/features/command-palette/pages/resumes.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "New thread"
-msgstr "Nouveau sujet"
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/features/command-palette/pages/resumes.tsx
-msgid "New Thread"
-msgstr "Nouveau sujet"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "No Advertising, No Tracking"
-msgstr "Pas de publicité, pas de suivi"
-
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "No applications match your filters."
 msgstr "Aucune candidature ne correspond à vos filtres."
 
@@ -2909,18 +1574,9 @@ msgstr "Aucune candidature ne correspond à vos filtres."
 msgid "No applications yet — add a few to see your funnel and reply rates."
 msgstr "Aucune candidature pour le moment — ajoutez-en quelques-unes pour voir votre entonnoir et vos taux de réponse."
 
-#. Error shown when AI import endpoint returns no parsed resume data
 #: src/dialogs/resume/import.tsx
-msgid "No data was returned from the AI provider."
-msgstr "Aucune donnée n'a été renvoyée par le fournisseur d'IA."
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "No passkeys registered yet."
-msgstr "Aucun passe-partout n'a encore été enregistré."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "No prior data"
-msgstr "Aucune donnée antérieure"
+msgid "No data was returned."
+msgstr ""
 
 #: src/components/ui/combobox.tsx
 msgid "No results found."
@@ -2930,8 +1586,8 @@ msgstr "Aucun résultat trouvé."
 msgid "No resume linked."
 msgstr "Aucun CV lié."
 
-#: src/routes/dashboard/resumes/-components/grid-view.tsx
-#: src/routes/dashboard/resumes/-components/list-view.tsx
+#: src/app/dashboard/resumes/-components/grid-view.tsx
+#: src/app/dashboard/resumes/-components/list-view.tsx
 msgid "No resumes match your search."
 msgstr "Aucun CV ne correspond à votre recherche."
 
@@ -2939,29 +1595,13 @@ msgstr "Aucun CV ne correspond à votre recherche."
 msgid "No resumes yet."
 msgstr "Aucun CV pour le moment."
 
-#: src/routes/builder/$resumeId/-components/version-history.tsx
-msgid "No saved versions yet."
-msgstr "Aucune version enregistrée pour le moment."
-
 #: src/features/applications/components/insights-view.tsx
 msgid "No source data yet."
 msgstr "Aucune donnée de source pour le moment."
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "No tested provider"
-msgstr "Fournisseur non testé"
-
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "No threads yet."
-msgstr "Aucun sujet de discussion pour l'instant."
-
 #: src/libs/locale.ts
 msgid "Norwegian"
 msgstr "Norvégien"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Not connected"
-msgstr "Non connecté"
 
 #: src/features/resume/stylesheet/editor.tsx
 msgid "Not sure what to write?"
@@ -2976,20 +1616,8 @@ msgstr "Notes"
 msgid "Odia"
 msgstr "Odia"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Ollama Cloud"
-msgstr "Nuage Ollama"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "One-Click Sign-In"
-msgstr "Connexion en un clic"
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Ongoing Maintenance"
-msgstr "Maintenance en cours"
-
 #. Helper note explaining the keep-together limitation
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Only applies when the section fits on a single page."
 msgstr "S'applique uniquement lorsque la section tient sur une seule page."
 
@@ -2999,86 +1627,30 @@ msgstr "Seules les {MAX_IMPORT} premières lignes sont importées à la fois —
 
 #. Resume card context menu action to open the resume editor
 #. Resume card dropdown action to open the resume editor
-#: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
-#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/context-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "Open"
 msgstr "Ouvrir"
-
-#: src/routes/builder/$resumeId/-components/dock.tsx
-msgid "Open AI agent"
-msgstr "Agent Open AI"
-
-#: src/routes/builder/$resumeId/-components/ai-assistant.tsx
-msgid "Open AI assistant"
-msgstr "Assistant Open AI"
-
-#. Button label to open the user's default email app
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Open Email Client"
-msgstr "Ouvrir le client de messagerie"
 
 #: src/features/resume/stylesheet/toolbar.tsx
 msgid "Open focus mode"
 msgstr "Mode de mise au point ouvert"
 
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "Open in builder"
-msgstr "Ouvrir dans le constructeur"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Open Integrations Settings"
-msgstr "Ouvrez Integrations Settings"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Open Source"
-msgstr "Open Source"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "OpenAI"
-msgstr "OpenAI"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "OpenAI-compatible"
-msgstr "Compatible avec OpenAI"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "OpenRouter"
-msgstr "OpenRouter"
-
 #: src/features/resume/stylesheet/editor.tsx
-#: src/routes/_home/-sections/donate.tsx
-#: src/routes/_home/-sections/footer.tsx
 msgid "opens in new tab"
 msgstr "s'ouvre dans un nouvel onglet"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Optionally, set a password so that only people with the password can view your resume through the link."
-msgstr "Eventuellement, définissez un mot de passe pour que seules les personnes ayant le mot de passe puissent consulter votre CV par le biais du lien."
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
 msgid "Options for {title}"
 msgstr "Options pour {title}"
-
-#: src/features/auth/components/social-auth.tsx
-msgctxt "Choose to authenticate with a social provider (Google, GitHub, etc.) instead of email and password"
-msgid "or continue with"
-msgstr "ou continuez avec"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Or upload a resume PDF"
 msgstr "Ou téléverser un CV PDF"
 
-#: src/components/input/rich-input.tsx
-msgid "Ordered List"
-msgstr "Liste triée"
-
 #: src/dialogs/resume/sections/volunteer.tsx
 msgid "Organization"
 msgstr "Organisation"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Overall Score"
-msgstr "Note globale"
 
 #: src/libs/resume/section.tsx
 msgid "Page"
@@ -3087,75 +1659,10 @@ msgstr "Page"
 #. Layout editor page label with 1-based page number
 #. placeholder {0}: pageIndex + 1
 #. placeholder {0}: targetPageIndex + 1
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Page {0}"
 msgstr "Page {0}"
-
-#: src/components/input/rich-input.tsx
-msgid "Paragraph"
-msgstr "Paragraphe"
-
-#: src/components/input/rich-input.tsx
-msgid "Paragraph and heading style"
-msgstr "Style de paragraphe et de titre"
-
-#. Authentication provider display name in account settings
-#. Label for passkey sign-in button
-#: src/features/auth/components/social-auth.tsx
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Passkey"
-msgstr "Passe-partout"
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Passkey deleted successfully."
-msgstr "La clé de sécurité a été supprimée avec succès."
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Passkey registered successfully."
-msgstr "La clé de sécurité a été enregistrée avec succès."
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Passkeys"
-msgstr "Passkeys"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Passkeys & 2FA"
-msgstr "Clés d'accès et 2FA"
-
-#. Authentication provider display name in account settings
-#. Label for password input on login form
-#. Label for password input on protected resume access form
-#. Label for password input on registration form
-#: src/dialogs/auth/disable-two-factor.tsx
-#: src/dialogs/auth/enable-two-factor.tsx
-#: src/features/auth/pages/login.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/auth/pages/resume-password.tsx
-#: src/features/settings/authentication/components/hooks.tsx
-#: src/features/settings/authentication/components/password.tsx
-msgid "Password"
-msgstr "Mot de passe"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Password cannot be empty."
-msgstr "Le mot de passe ne peut pas être vide."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Password Protection"
-msgstr "Protection par mot de passe"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Password protection has been disabled."
-msgstr "La protection par mot de passe a été désactivée."
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Password protection has been enabled."
-msgstr "La protection par mot de passe a été activée."
-
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Paste a job posting URL"
-msgstr "Coller l'URL d'une offre d'emploi"
 
 #: src/features/applications/components/import-applications-sheet.tsx
 msgid "Paste rows or upload a .csv. We map columns like Company, Role, Stage, Stage Date, Salary, Source and Tags."
@@ -3165,36 +1672,6 @@ msgstr "Collez des lignes ou téléversez un .csv. Nous associons les colonnes c
 msgid "Paste the posting — powers AI match scoring and tailoring."
 msgstr "Collez l'offre — elle alimente l'évaluation d'adéquation et l'adaptation par AI."
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Patch applied"
-msgstr "Patch appliqué"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Patch conflicted"
-msgstr "Le correctif était en conflit."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Patch failed"
-msgstr "Échec du correctif"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Patch pending"
-msgstr "Correctif en attente"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Patch rolled back"
-msgstr "Patch annulé"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Patch rolled back."
-msgstr "Patch annulé."
-
-#. File format label in import source selector
-#. File format label in import source selector
-#: src/dialogs/resume/import.tsx
-msgid "PDF"
-msgstr "PDF (EN ANGLAIS)"
-
 #: src/dialogs/resume/sections/education.tsx
 #: src/dialogs/resume/sections/experience.tsx
 #: src/dialogs/resume/sections/project.tsx
@@ -3202,20 +1679,12 @@ msgstr "PDF (EN ANGLAIS)"
 msgid "Period"
 msgstr "Période"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Perplexity"
-msgstr "Perplexité"
-
 #: src/libs/locale.ts
 msgid "Persian"
 msgstr "Persan"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Personalize your resume with any colors, fonts or designs, and make it your own."
-msgstr "Personnalisez votre CV avec les couleurs, polices ou designs de votre choix, et faites-en le vôtre."
-
+#: src/app/builder/[resumeId]/-sidebar/left/sections/basics.tsx
 #: src/dialogs/resume/sections/reference.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
 msgid "Phone"
 msgstr "Téléphone"
 
@@ -3239,22 +1708,6 @@ msgstr "Santé du pipeline sur toutes les candidatures"
 msgid "Plain text, ideal for AI tools and quick edits."
 msgstr "Texte brut, idéal pour les outils d'AI et les modifications rapides."
 
-#: src/features/auth/pages/reset-password.tsx
-msgid "Please enter a new password for your account"
-msgstr "Veuillez saisir un nouveau mot de passe pour votre compte"
-
-#: src/features/auth/pages/resume-password.tsx
-msgid "Please enter the password shared with you by the owner of the resume to continue."
-msgstr "Veuillez saisir le mot de passe qui vous a été communiqué par le propriétaire du Cv pour continuer."
-
-#: src/components/input/rich-input.tsx
-msgid "Please enter the URL you want to link to:"
-msgstr "Veuillez saisir l'URL vers laquelle vous souhaitez rediriger :"
-
-#: src/components/ui/donation-toast.tsx
-msgid "Please support the project"
-msgstr "Veuillez soutenir le projet"
-
 #: src/features/applications/components/file-attachment-field.tsx
 msgid "Please upload a PDF file."
 msgstr "Veuillez téléverser un fichier PDF."
@@ -3263,16 +1716,12 @@ msgstr "Veuillez téléverser un fichier PDF."
 msgid "Please wait while your PDF is being generated..."
 msgstr "Veuillez patienter pendant que votre PDF est en cours de génération..."
 
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "Please wait while your PDF is being generated…"
-msgstr "Veuillez patienter pendant la génération de votre PDF…"
-
 #: src/libs/locale.ts
 msgid "Polish"
 msgstr "Polonais"
 
 #. Preset button for setting picture aspect ratio to portrait orientation
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Portrait"
 msgstr "Portrait"
 
@@ -3289,16 +1738,11 @@ msgstr "Portugais (Portugal)"
 msgid "Position"
 msgstr "Poste"
 
+#: src/app/dashboard/settings/page.client.tsx
 #: src/features/command-palette/pages/navigation.tsx
 #: src/features/command-palette/pages/preferences/index.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/settings/preferences.tsx
 msgid "Preferences"
 msgstr "Préférences"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Prepare a conservative patch that improves clarity without changing my career narrative."
-msgstr "Préparez un correctif conservateur qui améliore la clarté sans modifier le récit de ma carrière."
 
 #: src/features/resume/export/use-resume-export.ts
 msgid "Preparing your resume for printing..."
@@ -3317,7 +1761,7 @@ msgstr "Appuyez sur <0>{RETURN_KEY}</0> ou sur <1>{COMMA_KEY}</1> pour ajouter o
 msgid "Press <0>Enter</0> to open"
 msgstr "Appuyez sur <0>Entrée</0> pour ouvrir"
 
-#: src/routes/builder/$resumeId/-components/mobile-builder-shell.tsx
+#: src/app/builder/[resumeId]/-components/mobile-builder-shell.tsx
 msgid "Preview"
 msgstr "Aperçu"
 
@@ -3325,19 +1769,13 @@ msgstr "Aperçu"
 msgid "Preview and export use the last valid version."
 msgstr "L'aperçu et l'exportation utilisent la dernière version valide."
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 msgid "Primary Color"
 msgstr "Couleur principale"
 
 #: src/dialogs/resume/sections/skill.tsx
 msgid "Proficiency"
 msgstr "Maîtrise"
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/settings/profile.tsx
-msgid "Profile"
-msgstr "Profil"
 
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
@@ -3355,26 +1793,6 @@ msgstr "Barre de progression"
 msgid "Projects"
 msgstr "Projets"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Protect your resume from unauthorized access with a password"
-msgstr "Protégez votre CV contre tout accès non autorisé à l'aide d'un mot de passe"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Protect your resume with a password, and let only people with the password view it."
-msgstr "Protégez votre CV à l'aide d'un mot de passe et ne laissez que les personnes possédant ce mot de passe le consulter."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Provider"
-msgstr "Fournisseur"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Provider connection verified."
-msgstr "Connexion au fournisseur vérifiée."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Provider model"
-msgstr "Modèle de fournisseur"
-
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
 #: src/libs/resume/section.tsx
@@ -3385,60 +1803,9 @@ msgstr "Publications"
 msgid "Publisher"
 msgstr "Éditeur"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Re-score"
-msgstr "Réévaluer"
-
-#: src/routes/_home/-sections/header.tsx
-msgid "Reactive Resume - Go to homepage"
-msgstr "Reactive Resume - Aller à la page d'accueil"
-
-#. Import source option for current Reactive Resume JSON format
-#: src/dialogs/resume/import.tsx
-msgid "Reactive Resume (JSON)"
-msgstr "Reactive Resume (JSON)"
-
-#: src/routes/_home/-sections/prefooter.tsx
-msgid "Reactive Resume continues to grow thanks to its vibrant community. This project owes its progress to numerous individuals who've dedicated their time and skills to make it better. We celebrate the coders who've enhanced its features on GitHub, the linguists whose translations on Crowdin have made it accessible to a broader audience, and the people who've donated to support its continued development."
-msgstr "Reactive Resume continue de se développer grâce à sa communauté dynamique. Ce projet doit ses progrès à de nombreuses personnes qui ont consacré leur temps et leurs compétences à l'améliorer. Nous rendons hommage aux codeurs qui ont amélioré ses fonctionnalités sur GitHub, aux linguistes dont les traductions sur Crowdin l'ont rendu accessible à un public plus large, et aux personnes qui ont fait des dons pour soutenir son développement continu."
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Reactive Resume is a free and open-source project, built with love and maintained by me and a community of contributors. Your donations help keep the lights on and the code flowing."
-msgstr "Reactive Resume est un projet libre et gratuit, construit avec amour et maintenu par moi-même et une communauté de contributeurs. Vos dons permettent de garder les lumières allumées et de continuer de coder."
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume."
-msgstr "Reactive Resume est un outil de création de CV gratuit et open-source qui simplifie le processus de création, de mise à jour et de partage de votre CV."
-
-#: src/components/ui/donation-toast.tsx
-msgid "Reactive Resume is free and open source. If it has helped you, please consider donating."
-msgstr "Reactive Resume est un logiciel libre et gratuit. S'il vous a été utile, n'hésitez pas à faire un don."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Reactive Resume is open-source, privacy-focused, and completely free. Unlike other resume builders, it doesn't show ads, track your data, or limit your features behind a paywall."
-msgstr "Reactive Resume est un logiciel libre, respectueux de la vie privée et entièrement gratuit. Contrairement à d'autres outils de création de CV, il n'affiche pas de publicité, ne suit pas vos données et ne limite pas vos fonctionnalités derrière un mur payant."
-
-#: src/routes/_home/-sections/sponsors.tsx
-msgid "Reactive Resume stays free, open-source, and independent because companies choose to support the work behind it. Their sponsorship helps fund hosting, maintenance, and continued development for the community."
-msgstr "Reactive Resume reste gratuit, open source et indépendant grâce au soutien d'entreprises qui choisissent de contribuer à son développement. Leur parrainage permet de financer l'hébergement, la maintenance et le développement continu pour la communauté."
-
-#. App version label in footer; includes semantic version variable
-#: src/components/ui/copyright.tsx
-msgid "Reactive Resume v<0>{__APP_VERSION__}</0>"
-msgstr "React Resume v<0>{__APP_VERSION__}</0>"
-
-#. Import source option for legacy Reactive Resume v4 JSON format
-#: src/dialogs/resume/import.tsx
-msgid "Reactive Resume v4 (JSON)"
-msgstr "Reactive Resume v4 (JSON)"
-
 #: src/features/resume/stylesheet/editor.tsx
 msgid "Read the Applying Custom Styles guide."
 msgstr "Consultez le guide « Application des styles personnalisés »."
-
-#: src/features/applications/components/application-form-sheet.tsx
-msgid "Reading…"
-msgstr "Lecture…"
 
 #: src/features/resume/stylesheet/status.tsx
 msgid "Ready to activate"
@@ -3460,7 +1827,7 @@ msgstr "Rectangle"
 msgid "Rectangle (Full Width)"
 msgstr "Rectangle (pleine largeur)"
 
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Redo"
 msgstr "Refaire"
 
@@ -3477,14 +1844,6 @@ msgstr "Références"
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Referred by…, things to emphasize, etc."
 msgstr "Recommandé par…, points à mettre en avant, etc."
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Register New Device"
-msgstr "Enregistrer un nouveau dispositif"
-
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Remember your password? <0/>"
-msgstr "Vous vous souvenez de votre mot de passe ? <0/>"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Remote, Hybrid, a city…"
@@ -3503,7 +1862,7 @@ msgstr "Supprimer {chip}"
 msgid "Remove contact"
 msgstr "Supprimer le contact"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom-fields.tsx
 msgid "Remove custom field"
 msgstr "Supprimer le champ personnalisé"
 
@@ -3511,23 +1870,11 @@ msgstr "Supprimer le champ personnalisé"
 msgid "Remove file"
 msgstr "Supprimer le fichier"
 
-#: src/components/input/rich-input.tsx
-msgid "Remove link"
-msgstr "Supprimer le lien"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Remove Password"
-msgstr "Supprimer le mot de passe"
-
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Remove tag"
 msgstr "Supprimer l’étiquette"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Removing password protection..."
-msgstr "Suppression de la protection par mot de passe..."
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Rename"
 msgstr "Renommer"
 
@@ -3535,78 +1882,23 @@ msgstr "Renommer"
 msgid "Reorder"
 msgstr "Réorganiser"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom-fields.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom-fields.tsx
 msgid "Reorder custom field"
 msgstr "Réorganiser le champ personnalisé"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Report a Bug"
-msgstr "Signaler un bug"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Report an issue"
-msgstr "Signaler un problème"
-
-#: src/features/settings/pages/profile.tsx
-msgid "Resend verification email"
-msgstr "Renvoyer l'email de vérification"
-
-#: src/features/settings/pages/profile.tsx
-msgid "Resending verification email..."
-msgstr "Renvoi de l'e-mail de vérification..."
-
 #. Destructive confirmation button label when resetting a resume section
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Reset"
 msgstr "Réinitialiser"
-
-#. Primary action button label on reset-password form
-#: src/features/auth/pages/reset-password.tsx
-msgid "Reset Password"
-msgstr "Réinitialiser le mot de passe"
 
 #: src/features/resume/stylesheet/toolbar.tsx
 msgid "Reset to applied stylesheet"
 msgstr "Réinitialiser la feuille de style appliquée"
 
-#: src/features/auth/pages/reset-password.tsx
-msgid "Reset your password"
-msgstr "Réinitialisez votre mot de passe"
-
-#: src/features/auth/pages/reset-password.tsx
-msgid "Resetting your password..."
-msgstr "Réinitialisation de votre mot de passe..."
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Resources"
-msgstr "Ressources"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Restore"
-msgstr "Restaurer"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Restore the resume to before this patch? This will roll back this patch and any patches applied after it."
-msgstr "Restaurer la reprise à un état antérieur à ce correctif ? Cette action annulera ce correctif ainsi que tous les correctifs appliqués ultérieurement."
-
-#: src/routes/builder/$resumeId/-components/version-history.tsx
-msgid "Restore this version?"
-msgstr "Restaurer cette version ?"
-
 #: src/features/applications/components/application-form-sheet.tsx
 #: src/features/resume/export/download-dialog.tsx
-#: src/routes/agent/-components/resume-pane.tsx
-#: src/routes/agent/$threadId.tsx
 msgid "Resume"
 msgstr "CV"
-
-#: src/libs/resume/section.tsx
-msgid "Resume Analysis"
-msgstr "Analyse de CV"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Resume analysis complete."
-msgstr "L'analyse du curriculum vitae est terminée."
 
 #: src/features/resume/preview/resume-accessible-text.tsx
 msgid "Resume content"
@@ -3616,45 +1908,40 @@ msgstr "Contenu du CV"
 msgid "Resume file"
 msgstr "Fichier de CV"
 
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Resume has been deleted."
+msgstr ""
+
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Resume has been locked and can no longer be edited."
+msgstr ""
+
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "Resume has been unlocked and can now be edited."
+msgstr ""
+
 #: src/features/applications/components/application-card.tsx
 msgid "Resume linked"
 msgstr "CV lié"
 
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
+msgid "Resume locked."
+msgstr ""
+
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Resume options"
 msgstr "Options de CV"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Resume patch"
-msgstr "Reprise du patch"
+#: src/app/builder/[resumeId]/-components/header.tsx
+msgid "Resume unlocked."
+msgstr ""
 
+#: src/app/dashboard/layout.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 #: src/features/command-palette/pages/navigation.tsx
 #: src/features/command-palette/pages/resumes.tsx
-#: src/routes/_home/-sections/statistics.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
-#: src/routes/dashboard/resumes/index.tsx
 msgid "Resumes"
 msgstr "CVs"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Retry"
-msgstr "Réessayer"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Review the resume against a job description and ask me questions before changing uncertain sections."
-msgstr "Veuillez vérifier votre CV en le comparant à la description du poste et posez-moi des questions avant de modifier les sections qui vous semblent incertaines."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Rework the summary so it targets a senior engineering manager role without sounding generic."
-msgstr "Remaniez le résumé pour qu'il cible un poste de responsable d'ingénierie senior sans paraître générique."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Rewrite this resume for a startup founder-to-product-lead transition with clear business impact."
-msgstr "Réécrivez ce CV pour une transition de fondateur de startup à responsable produit avec un impact commercial clair."
-
-#: src/components/input/rich-input.tsx
-msgid "Right Align"
-msgstr "Alignement à droite"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Role (optional)"
@@ -3664,7 +1951,7 @@ msgstr "Poste (facultatif)"
 msgid "Role / title"
 msgstr "Poste / titre"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Role A–Z"
 msgstr "Poste A–Z"
 
@@ -3676,13 +1963,9 @@ msgstr "Progression de poste"
 msgid "Romanian"
 msgstr "Roumain"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Rotation"
 msgstr "Rotation"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Run your first analysis to get a scorecard, strengths, and prioritized suggestions."
-msgstr "Effectuez votre première analyse pour obtenir un tableau de bord, des points forts et des suggestions classées par ordre de priorité."
 
 #: src/libs/locale.ts
 msgid "Russian"
@@ -3697,17 +1980,11 @@ msgstr "Salaire"
 msgid "Salary range"
 msgstr "Fourchette salariale"
 
-#. Passkey rename prompt confirm action in authentication settings
 #: src/features/applications/components/application-detail-sheet.tsx
-#: src/features/settings/authentication/components/passkeys.tsx
 msgid "Save"
 msgstr "Économiser"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Save & Test Provider"
-msgstr "Fournisseur de sauvegarde et de test"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Save & Upload"
 msgstr "Enregistrer et télécharger"
 
@@ -3731,47 +2008,22 @@ msgstr "Enregistrer les modifications"
 #: src/dialogs/resume/sections/skill.tsx
 #: src/dialogs/resume/sections/summary-item.tsx
 #: src/dialogs/resume/sections/volunteer.tsx
-#: src/features/settings/pages/profile.tsx
 msgid "Save Changes"
 msgstr "Enregistrer les modifications"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Save model"
-msgstr "Enregistrer le modèle"
-
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Saved"
 msgstr "Enregistré"
 
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Saving…"
 msgstr "Sauvegarde…"
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Scan the QR code below with your preferred authenticator app. You can also copy the secret below and paste it into your app."
-msgstr "Scannez le code QR ci-dessous avec votre application d'authentification préférée. Vous pouvez également copier le secret ci-dessous et le coller dans votre application."
 
 #: src/dialogs/resume/sections/education.tsx
 msgid "School"
 msgstr "École"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Score my fit"
-msgstr "Évaluer mon adéquation"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Scorecard"
-msgstr "Fiche d'évaluation"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Scoring your fit…"
-msgstr "Évaluation de votre adéquation…"
-
-#: src/routes/dashboard/-components/sidebar.tsx
-msgid "Search"
-msgstr "Recherche"
-
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Search applications…"
 msgstr "Rechercher des candidatures…"
 
@@ -3790,7 +2042,7 @@ msgstr "Rechercher une icône"
 msgid "Search for…"
 msgstr "Rechercher…"
 
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "Search resumes..."
 msgstr "Rechercher des CV..."
 
@@ -3803,12 +2055,8 @@ msgstr "Rechercher..."
 msgid "Search…"
 msgstr "Rechercher…"
 
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Secret copied to clipboard."
-msgstr "Secret copié dans le presse-papiers."
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Section options"
 msgstr "Options de section"
 
@@ -3816,34 +2064,14 @@ msgstr "Options de section"
 msgid "Section Type"
 msgstr "Type de section"
 
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "See how this resume matches the posting"
-msgstr "Voyez comment ce CV correspond à l'offre"
-
 #. placeholder {0}: app.company
 #: src/features/applications/components/table-view.tsx
 msgid "Select {0}"
 msgstr "Sélectionner {0}"
 
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Select a resume"
-msgstr "Sélectionnez un CV"
-
-#: src/routes/agent/index.tsx
-msgid "Select a thread"
-msgstr "Sélectionnez une discussion"
-
 #: src/features/applications/components/table-view.tsx
 msgid "Select all"
 msgstr "Tout sélectionner"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Select an agent model"
-msgstr "Sélectionnez un modèle d'agent"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Select an AI provider"
-msgstr "Sélectionnez un fournisseur d'IA"
 
 #: src/components/ui/combobox.tsx
 msgid "Select..."
@@ -3853,89 +2081,27 @@ msgstr "Sélectionner..."
 msgid "selected"
 msgstr "sélectionné"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Self-Host with Docker"
-msgstr "Auto-hébergement avec Docker"
-
 #: src/features/resume/stylesheet/editor.tsx
 msgid "Semantic CSS stylesheet"
 msgstr "Feuille de style CSS sémantique"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Send message"
-msgstr "Envoyer un message"
-
-#. Primary action button label on forgot-password form
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Send Password Reset Email"
-msgstr "Envoyer un e-mail de réinitialisation du mot de passe"
-
-#: src/features/auth/pages/forgot-password.tsx
-msgid "Sending password reset email..."
-msgstr "Envoi de l'e-mail de réinitialisation du mot de passe..."
-
-#: src/components/input/rich-input.tsx
-msgid "Separator"
-msgstr "Séparateur"
 
 #: src/libs/locale.ts
 msgid "Serbian"
 msgstr "Serbe"
 
-#: src/features/settings/authentication/components/password.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Set Password"
-msgstr "Définir un mot de passe"
-
-#: src/dialogs/resume/import.tsx
-msgid "Set up a provider"
-msgstr "Mettre en place un fournisseur"
-
-#: src/routes/builder/$resumeId/-components/ai-assistant.tsx
-msgid "Set up an AI provider"
-msgstr "Mettre en place un fournisseur d'IA"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Set up an AI provider before starting a thread."
-msgstr "Configurez un fournisseur d'IA avant de démarrer un thread."
-
-#: src/routes/builder/$resumeId/-components/ai-assistant.tsx
-msgid "Set up an AI provider to chat about this resume and apply edits automatically."
-msgstr "Configurez un fournisseur d'IA pour discuter de ce CV et appliquer automatiquement les modifications."
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Set up an AI provider to get started."
-msgstr "Commencez par mettre en place un fournisseur d'IA."
-
+#: src/app/dashboard/layout.tsx
+#: src/app/dashboard/settings/page.client.tsx
 #: src/features/command-palette/pages/navigation.tsx
-#: src/routes/agent/-components/new-thread-setup.tsx
-#: src/routes/dashboard/-components/sidebar.tsx
 msgid "Settings"
 msgstr "Paramètres"
 
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Setup Authenticator App"
-msgstr "Configurer l'application d'authentification"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Shadow Width"
 msgstr "Largeur de l'ombre"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Share your resume with a public URL, and let others view it."
-msgstr "Partagez votre CV avec une URL publique et permettez à d'autres personnes de le consulter."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Shareable Links"
-msgstr "Liens partageables"
-
-#: src/libs/resume/section.tsx
-msgid "Sharing"
-msgstr "Partage"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "Show"
 msgstr "Afficher"
 
@@ -3956,25 +2122,7 @@ msgstr "Afficher {0} de plus"
 msgid "Show link in title"
 msgstr "Afficher le lien dans le titre"
 
-#. Accessible label for button that reveals password in registration form
-#. Accessible label for button that reveals password in reset-password form
-#. Accessible label for button that reveals password on protected resume screen
-#. Accessible label for button that reveals the password in login form
-#. Accessible label for toggle button that reveals the masked current password
-#. Accessible label for toggle button that reveals the masked new password
-#. Accessible label for toggle button that reveals the masked password in two-factor disable dialog
-#. Accessible label for toggle button that reveals the masked password in two-factor setup
-#: src/dialogs/auth/change-password.tsx
-#: src/dialogs/auth/disable-two-factor.tsx
-#: src/dialogs/auth/enable-two-factor.tsx
-#: src/features/auth/pages/login.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/auth/pages/reset-password.tsx
-#: src/features/auth/pages/resume-password.tsx
-msgid "Show password"
-msgstr "Afficher le mot de passe"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Show picture"
 msgstr "Afficher l'image"
 
@@ -3989,52 +2137,13 @@ msgid "Showing {0} of {1}"
 msgstr "Affichage de {0} sur {1}"
 
 #. Layout editor column label for the secondary sidebar area
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Sidebar"
 msgstr "Encart"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/index.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/index.tsx
 msgid "Sidebar Width"
 msgstr "Largeur de l'encart"
-
-#. Primary action button label on login form
-#: src/features/auth/pages/login.tsx
-msgid "Sign in"
-msgstr "Se connecter"
-
-#. Call-to-action link from forgot-password page to login page
-#. Call-to-action link from registration page to login page
-#: src/features/auth/pages/forgot-password.tsx
-#: src/features/auth/pages/register.tsx
-msgid "Sign in now"
-msgstr "S'inscrire maintenant"
-
-#. Title on the login page
-#: src/features/auth/pages/login.tsx
-msgid "Sign in to your account"
-msgstr "Se connecter à votre compte"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Sign in with GitHub, Google or a custom OAuth provider."
-msgstr "Connectez-vous avec GitHub, Google ou un fournisseur OAuth personnalisé."
-
-#. Primary action button label on registration form
-#: src/features/auth/pages/register.tsx
-msgid "Sign up"
-msgstr "S'inscrire"
-
-#: src/features/auth/components/social-auth.tsx
-#: src/features/auth/pages/login.tsx
-msgid "Signing in..."
-msgstr "Connexion en cours..."
-
-#: src/features/user/dropdown-menu.tsx
-msgid "Signing out..."
-msgstr "Déconnexion en cours..."
-
-#: src/features/auth/pages/register.tsx
-msgid "Signing up..."
-msgstr "Inscription en cours..."
 
 #: src/dialogs/resume/template/data.ts
 msgid "Single-column with a magenta left border accent; compact and efficient for entry-level or internship applications."
@@ -4060,7 +2169,11 @@ msgstr "Une seule colonne avec des titres de section en majuscules et une ligne 
 msgid "Single-column; polished and serious for senior or enterprise-level positions."
 msgstr "Colonne unique ; soigné et sérieux pour les postes de seniors ou de direction."
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/features/settings/pages/profile.tsx
+msgid "Single-User Mode"
+msgstr ""
+
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Size"
 msgstr "Taille"
 
@@ -4070,10 +2183,9 @@ msgstr "Taille"
 msgid "Skills"
 msgstr "Compétences"
 
-#: src/routes/_home/route.tsx
-#: src/routes/builder/$resumeId/-components/desktop-builder-shell.tsx
-#: src/routes/builder/$resumeId/-components/mobile-builder-shell.tsx
-#: src/routes/dashboard/route.tsx
+#: src/app/builder/[resumeId]/-components/desktop-builder-shell.tsx
+#: src/app/builder/[resumeId]/-components/mobile-builder-shell.tsx
+#: src/app/dashboard/layout.tsx
 msgid "Skip to main content"
 msgstr "Passer au contenu principal"
 
@@ -4089,27 +2201,17 @@ msgstr "Slovène"
 msgid "Slug"
 msgstr "Slug"
 
-#: src/components/layout/error-screen.tsx
-msgid "Something went wrong"
-msgstr "Quelque chose s'est mal passé"
-
-#. Fallback error description when resume analysis request fails
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Something went wrong while analyzing your resume."
-msgstr "Une erreur s'est produite lors de l'analyse de votre CV."
-
 #: src/features/applications/components/application-actions-menu.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Something went wrong. Please try again."
 msgstr "Une erreur s'est produite. Veuillez réessayer."
 
-#: src/routes/dashboard/applications/index.tsx
-#: src/routes/dashboard/resumes/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
+#: src/app/dashboard/resumes/page.client.tsx
 msgid "Sort by"
 msgstr "Trier par"
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Sort by…"
 msgstr "Trier par…"
 
@@ -4119,16 +2221,11 @@ msgstr "Trier par…"
 msgid "Source"
 msgstr "Origine"
 
-#: src/routes/_home/-sections/footer.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Source Code"
-msgstr "Code source"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Spacing (Horizontal)"
 msgstr "Espacement (horizontal)"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/page-section.tsx
 msgid "Spacing (Vertical)"
 msgstr "Espacement (vertical)"
 
@@ -4136,17 +2233,9 @@ msgstr "Espacement (vertical)"
 msgid "Spanish"
 msgstr "Espagnol"
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Sponsors"
-msgstr "Sponsors"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Sponsorships"
-msgstr "Soutenir le projet"
-
 #. Preset button for setting picture aspect ratio to square
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 #: src/components/level/combobox.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Square"
 msgstr "Carré"
 
@@ -4159,68 +2248,23 @@ msgstr "Étape"
 msgid "Stage date"
 msgstr "Date de l’étape"
 
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub (opens in new tab)"
-msgstr "Ajoutez-nous en favori sur GitHub (s'ouvre dans un nouvel onglet)"
-
-#. placeholder {0}: starCount.toLocaleString()
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Ajoutez-nous en favori sur GitHub, actuellement {0} étoiles (s'ouvre dans un nouvel onglet)"
-
-#: src/routes/agent/$threadId.tsx
-msgid "Start a new thread"
-msgstr "Créer une nouvelle discussion"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Start a thread"
-msgstr "Créer une discussion"
-
 #: src/dialogs/resume/index.tsx
 msgid "Start building your resume by giving it a name."
 msgstr "Commencez à créer votre CV en lui donnant un nom."
 
-#: src/routes/dashboard/resumes/-components/cards/create-card.tsx
-#: src/routes/dashboard/resumes/-components/list-view.tsx
+#: src/app/dashboard/resumes/-components/cards/create-card.tsx
+#: src/app/dashboard/resumes/-components/list-view.tsx
 msgid "Start building your resume from scratch"
 msgstr "Commencez à rédiger votre CV en partant de zéro"
 
-#: src/routes/agent/index.tsx
-msgid "Start new thread"
-msgstr "Créer une nouvelle discussion"
-
 #. Layout editor toggle that forces a section to begin on a new page
-#: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/layout/pages.tsx
 msgid "Start on new page"
 msgstr "Commencer sur une nouvelle page"
-
-#: src/routes/agent/-components/new-thread-setup.tsx
-msgid "Start Thread"
-msgstr "Créer un sujet"
-
-#: src/libs/resume/section.tsx
-msgid "Statistics"
-msgstr "Statistiques"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "Stay"
 msgstr "Rester"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Stop generation"
-msgstr "Génération stop"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Strengths"
-msgstr "Points forts"
-
-#: src/components/input/rich-input.tsx
-msgid "Strike"
-msgstr "Barré"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Strong fit"
-msgstr "Forte adéquation"
 
 #: src/features/resume/stylesheet/toolbar.tsx
 msgid "Stylesheet editor"
@@ -4230,30 +2274,14 @@ msgstr "Éditeur de feuilles de style"
 msgid "Stylesheet has errors"
 msgstr "La feuille de style contient des erreurs"
 
-#: src/routes/_home/-sections/footer.tsx
-msgid "Subreddit"
-msgstr "Subreddit"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "Suggestions"
-msgstr "Suggestions"
-
 #. Fallback title for a custom summary item in resume builder when content is empty
 #. Fallback title for a custom summary item in resume builder when content is unavailable
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
 #: src/libs/resume/section.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
 msgid "Summary"
 msgstr "Résumé"
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Support Reactive Resume"
-msgstr "Soutenir Reactive Resume"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Support the app by doing what you can!"
-msgstr "Soutenez l'application en donnant ce que vous pouvez !"
 
 #: src/libs/locale.ts
 msgid "Swedish"
@@ -4276,7 +2304,7 @@ msgstr "Passage au modèle {0}."
 msgid "Synced changes made in another tab."
 msgstr "Modifications synchronisées effectuées dans un autre onglet."
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Table"
 msgstr "Tableau"
 
@@ -4289,18 +2317,6 @@ msgstr "Mots-clés"
 #: src/dialogs/resume/index.tsx
 msgid "Tags can be used to categorize your resume by keywords."
 msgstr "Les mots-clés peuvent être utilisés pour catégoriser vos CVs."
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Tailor my resume"
-msgstr "Adapter mon CV"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Tailor this resume to a product manager job description and emphasize roadmap ownership, stakeholder communication, and measurable launch outcomes."
-msgstr "Adaptez ce CV à la description de poste de chef de produit et mettez l'accent sur la responsabilité de la feuille de route, la communication avec les parties prenantes et les résultats mesurables du lancement."
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Tailoring failed."
-msgstr "L'adaptation a échoué."
 
 #: src/libs/locale.ts
 msgid "Tamil"
@@ -4318,28 +2334,7 @@ msgstr "Modèle"
 msgid "Template Gallery"
 msgstr "Galerie de modèles"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Templates"
-msgstr "Modèles"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Test"
-msgstr "Test"
-
-#: src/routes/_home/-sections/testimonials.tsx
-msgid "Testimonials"
-msgstr "Témoignages"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Testing…"
-msgstr "Test…"
-
-#: src/components/input/rich-input.tsx
-msgid "Text alignment"
-msgstr "Alignement du texte"
-
-#: src/components/input/rich-input.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 msgid "Text Color"
 msgstr "Couleur du texte"
 
@@ -4347,78 +2342,26 @@ msgstr "Couleur du texte"
 msgid "Thai"
 msgstr "Thaïlandais"
 
-#: src/routes/_home/-sections/sponsors.tsx
-msgid "Thank you to our sponsors"
-msgstr "Merci à nos sponsors"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "The agent needs your input."
-msgstr "L'agent a besoin de votre contribution."
-
-#. Error description when AI returns invalid resume analysis format
-#: src/routes/builder/$resumeId/-sidebar/right/sections/resume-analysis.tsx
-msgid "The AI returned an invalid analysis format. Please try again."
-msgstr "L'IA a renvoyé un format d'analyse non valide. Veuillez réessayer."
-
-#: src/features/settings/pages/api-keys.tsx
-msgid "The API key has been deleted successfully."
-msgstr "La clé API a été supprimée avec succès."
-
-#: src/features/settings/pages/api-keys.tsx
-msgid "The API key will no longer be able to access your data after deletion. This action cannot be undone."
-msgstr "La clé API ne pourra plus accéder à vos données après la suppression. Cette action ne peut pas être annulée."
-
 #. Empty-state message when no command palette results match the search query
 #: src/features/command-palette/index.tsx
 msgid "The command you're looking for doesn't exist."
 msgstr "La commande que vous recherchez n'existe pas."
 
-#. Error shown when AI parsing returns invalid resume structure during import
-#: src/dialogs/resume/import.tsx
-msgid "The imported file could not be parsed into a valid resume."
-msgstr "Le fichier importé n'a pas pu être analysé dans un résumé valide."
-
 #: src/components/layout/not-found-screen.tsx
 msgid "The page you're looking for may have been moved or no longer exists."
 msgstr "La page que vous recherchez a peut-être été déplacée ou n'existe plus."
-
-#: src/features/auth/pages/resume-password.tsx
-msgid "The password you entered is incorrect"
-msgstr "Le mot de passe saisi est incorrect"
 
 #: src/features/resume/preview/preview.browser.tsx
 msgid "The resume preview could not be updated. The last valid preview is still shown."
 msgstr "L'aperçu du CV n'a pas pu être mis à jour. Le dernier aperçu valide est toujours affiché."
 
-#: src/features/auth/pages/resume-password.tsx
-msgid "The resume you are trying to access is password protected"
-msgstr "Le CV auquel vous essayez d'accéder est protégé par un mot de passe"
-
-#: src/components/input/rich-input.tsx
-msgid "The URL you entered is not valid."
-msgstr "L'URL que vous avez saisie n'est pas valide."
-
-#: src/routes/agent/-components/resume-pane.tsx
-msgid "The working resume was deleted. This thread is read-only."
-msgstr "Le CV a été supprimé. Cette discussion est en lecture seule."
-
-#. Menu item that opens appearance theme selection submenu
+#: src/app/dashboard/settings/page.client.tsx
 #: src/features/command-palette/pages/preferences/theme.tsx
 #: src/features/settings/pages/preferences.tsx
-#: src/features/user/dropdown-menu.tsx
 msgid "Theme"
 msgstr "Thème"
 
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Then, enter the 6 digit code that the app provides to continue."
-msgstr "Ensuite, entrez le code à 6 chiffres fourni par l'application pour continuer."
-
 #: src/features/resume/export/use-resume-export.ts
-msgid "There was a problem while generating the DOCX, please try again."
-msgstr "Il y a eu un problème lors de la génération du DOCX, veuillez réessayer."
-
-#: src/features/resume/export/use-resume-export.ts
-#: src/routes/agent/-components/resume-pane.tsx
 msgid "There was a problem while generating the PDF, please try again."
 msgstr "Un problème est survenu lors de la génération du PDF, veuillez réessayer."
 
@@ -4426,52 +2369,27 @@ msgstr "Un problème est survenu lors de la génération du PDF, veuillez réess
 msgid "There was a problem while preparing your resume for printing, please try again."
 msgstr "Un problème est survenu lors de la préparation de votre CV pour l'impression, veuillez réessayer."
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Thinking"
-msgstr "Pensée"
-
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "This action cannot be undone."
 msgstr "Cette action est irréversible."
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "This action cannot be undone. All your data will be permanently deleted."
-msgstr "Cette action ne peut pas être annulée. Toutes vos données seront définitivement supprimées."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "This action cannot be undone. Conversation messages and uploaded attachments will be removed. The working resume remains in your dashboard and can be deleted separately."
-msgstr "Cette action est irréversible. Les messages de conversation et les pièces jointes seront supprimés. Votre CV restera disponible sur votre tableau de bord et pourra être supprimé séparément."
-
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "This action cannot be undone. Messages and thread attachments will be removed."
-msgstr "Cette action est irréversible. Les messages et les pièces jointes seront supprimés."
-
-#: src/routes/agent/$threadId.tsx
-msgid "This agent thread could not be opened."
-msgstr "Impossible d'ouvrir cette discussion avec cet agent."
-
-#: src/routes/builder/$resumeId/-components/ai-assistant.tsx
-msgid "This assistant could not be opened."
-msgstr "Impossible d'ouvrir cet assistant."
+#: src/app/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+msgid "This action cannot be undone. This will permanently delete the resume and all its data."
+msgstr ""
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "This entry will be permanently deleted. This can't be undone."
 msgstr "Cette entrée sera supprimée définitivement. Cette action est irréversible."
 
-#: src/dialogs/resume/import.tsx
-msgid "This feature requires a connected AI provider. Please set one up in the settings."
-msgstr "Cette fonctionnalité nécessite un fournisseur d'IA connecté. Veuillez en configurer un dans les paramètres."
+#: src/features/settings/pages/profile.tsx
+msgid "This is a personal deployment. Authentication has been disabled — you are always signed in as the owner."
+msgstr ""
 
 #: src/dialogs/resume/index.tsx
 msgid "This is a URL-friendly name for your resume."
 msgstr "Il s'agit d'un nom convivial pour l'URL de votre CV."
 
-#: src/dialogs/resume/import.tsx
-msgid "This may take a few minutes, depending on the response of the AI provider. Please do not close the window or refresh the page."
-msgstr "Cela peut prendre quelques minutes, en fonction de la réponse du fournisseur d'IA. Ne fermez pas la fenêtre et n'actualisez pas la page."
-
-#: src/routes/builder/$resumeId/-sidebar/left/index.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/index.tsx
 msgid "This resume is locked"
 msgstr "Ce CV est verrouillé."
 
@@ -4487,73 +2405,17 @@ msgstr "Ce CV a été mis à jour par un agent d'IA."
 msgid "This resume's sharing settings changed elsewhere."
 msgstr "Les paramètres de partage de ce CV ont été modifiés ailleurs."
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/notes.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/sections/notes.tsx
 msgid "This section is reserved for your personal notes specific to this resume. The content here remains private and is not shared with anyone else."
 msgstr "Cette section est réservée à vos notes personnelles spécifiques à ce CV. Le contenu ici reste privé et n’est partagé avec personne d’autre."
 
-#: src/features/auth/pages/register.tsx
-msgid "This step is optional, but recommended."
-msgstr "Cette étape est facultative, mais recommandée."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "This thread is archived. New messages cannot be sent."
-msgstr "Cette discussion est archivée. Il n'est plus possible d'envoyer de nouveaux messages."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "This thread is read-only"
-msgstr "Ce fil de discussion est en lecture seule"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "This thread is read-only because the working resume or AI provider is unavailable."
-msgstr "Ce fil de discussion est en lecture seule car le fournisseur de CV ou d'IA est indisponible."
-
-#: src/dialogs/api-key/create.tsx
-msgid "This will generate a new API key to access the Reactive Resume API to allow machines to interact with your resume data."
-msgstr "Cela générera une nouvelle clé API pour accéder à l'API Reactive Resume afin de permettre aux machines d'interagir avec les données de votre CV."
-
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "This will help you identify it later, if you plan to have multiple passkeys."
-msgstr "Cela vous aidera à l'identifier plus tard, si vous prévoyez d'avoir plusieurs codes d'accès."
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "This will remove all items from this section."
 msgstr "Cette opération permet de supprimer tous les éléments de cette section."
-
-#: src/routes/agent/-components/agent-chat.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-msgid "Thread actions"
-msgstr "Actions du fil de discussion"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Thread archived."
-msgstr "Discussion archivée."
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Thread deleted."
-msgstr "Sujet supprimé."
-
-#: src/features/command-palette/pages/navigation.tsx
-#: src/features/command-palette/pages/resumes.tsx
-#: src/routes/agent/-components/thread-sidebar.tsx
-#: src/routes/agent/$threadId.tsx
-msgid "Threads"
-msgstr "Fils"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Tighten the skills section so it supports the target role instead of reading like a keyword dump."
-msgstr "Réduisez la section « compétences » pour qu'elle corresponde au rôle visé au lieu de ressembler à un simple assemblage de mots-clés."
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Timelapse demonstration of building a resume with Reactive Resume"
-msgstr "Démonstration en accéléré de la construction d'un CV avec Reactive Resume"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "Timeline"
 msgstr "Chronologie"
-
-#: src/dialogs/api-key/create.tsx
-msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
-msgstr "Conseil : donnez un nom à votre clé API, correspondant à l'objectif de la clé, pour vous aider à l'identifier ultérieurement."
 
 #: src/dialogs/resume/index.tsx
 msgid "Tip: You can name the resume referring to the position you are applying for."
@@ -4566,69 +2428,36 @@ msgstr "Astuce : Vous pouvez nommer le CV en faisant référence au poste pour 
 msgid "Title"
 msgstr "Titre"
 
-#: src/features/settings/pages/danger-zone.tsx
-msgid "To delete your account, you need to enter the confirmation text and click the button below."
-msgstr "Pour supprimer votre compte, vous devez saisir le texte de confirmation et cliquer sur le bouton ci-dessous."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Together.ai"
-msgstr "Ensemble.ai"
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-base.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/shared/section-base.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-base.tsx
+#: src/app/builder/[resumeId]/-sidebar/right/shared/section-base.tsx
 msgid "Toggle {sectionTitle} section"
 msgstr "Basculer la section {sectionTitle}"
 
 #. Screen-reader label for opening or closing the left sidebar in resume builder
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Toggle left sidebar"
 msgstr "Barre latérale gauche"
 
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Toggle page stacking"
 msgstr "Basculer l'empilement des pages"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Toggle resume preview"
-msgstr "Afficher/masquer l'aperçu du CV"
-
 #. Screen-reader label for opening or closing the right sidebar in resume builder
-#: src/routes/builder/$resumeId/-components/header.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Toggle right sidebar"
 msgstr "Barre latérale droite"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Toggle threads"
-msgstr "Basculer les fils"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Track a job you're applying to and link the resume you sent."
 msgstr "Suivez une offre à laquelle vous postulez et liez le CV envoyé."
 
-#: src/routes/dashboard/applications/index.tsx
+#: src/app/dashboard/applications/page.client.tsx
 msgid "Track your first application"
 msgstr "Suivre votre première candidature"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Track your resume's views and downloads"
-msgstr "Suivez les consultations et les téléchargements de votre CV"
-
-#: src/routes/_home/-sections/footer.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/information.tsx
-msgid "Translations"
-msgstr "Traductions"
-
-#: src/components/layout/error-screen.tsx
-msgid "Try again"
-msgstr "Essayer à nouveau"
 
 #: src/libs/locale.ts
 msgid "Turkish"
 msgstr "Turc"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
-msgstr "Activez le partage public pour savoir combien de fois votre CV a été consulté ou téléchargé. Vous êtes le seul à pouvoir consulter les statistiques de votre CV."
 
 #: src/dialogs/resume/template/data.ts
 msgid "Two-column with a bold colored sidebar and skill bars; great for creative or tech roles where visual flair is welcome."
@@ -4666,32 +2495,10 @@ msgstr "Deux colonnes, texte minimal et dense, sans éléments décoratifs ; par
 msgid "Two-column, minimal with light gray sidebar and subtle icons; professional and understated for legal, finance, or executive roles."
 msgstr "Deux colonnes, minimal avec un encart gris clair et des icônes subtiles ; professionnel et discret pour les fonctions juridiques, financières ou exécutives."
 
-#: src/features/auth/pages/verify-2fa.tsx
-#: src/features/settings/authentication/components/two-factor.tsx
-msgid "Two-Factor Authentication"
-msgstr "Authentification à deux facteurs"
-
-#: src/dialogs/auth/disable-two-factor.tsx
-msgid "Two-factor authentication has been disabled successfully."
-msgstr "L'authentification à deux facteurs a été désactivée avec succès."
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Two-factor authentication has been setup successfully."
-msgstr "L'authentification à deux facteurs a été mise en place avec succès."
-
-#. Accessible title for QR code image shown during two-factor setup
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Two-Factor Authentication QR Code"
-msgstr "Authentification à deux facteurs QR Code"
-
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 #: src/dialogs/resume/import.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Type"
 msgstr "Type"
-
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Type \"{CONFIRMATION_TEXT}\" to confirm"
-msgstr "Tapez \"{CONFIRMATION_TEXT}\" pour confirmer"
 
 #. Placeholder in command palette input on root page
 #. Screen-reader dialog description instructing users how to use the command palette
@@ -4712,12 +2519,8 @@ msgstr "Ukrainien"
 msgid "Unarchive"
 msgstr "Désarchiver"
 
-#: src/components/input/rich-input.tsx
-msgid "Underline"
-msgstr "Souligner"
-
+#: src/app/builder/[resumeId]/-components/dock.tsx
 #: src/dialogs/resume/template/gallery.tsx
-#: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Undo"
 msgstr "Défaire"
 
@@ -4725,34 +2528,16 @@ msgstr "Défaire"
 msgid "Undo stylesheet edit"
 msgstr "Annuler la modification de la feuille de style"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Unlimited Resumes"
-msgstr "CVs illimités"
-
-#: src/features/settings/authentication/components/hooks.tsx
-msgid "Unlinking your {providerName} account..."
-msgstr "Déconnexion de votre compte {providerName} ..."
-
-#. Primary action button label to unlock a password-protected resume
 #. Resume card context menu action to remove edit lock
 #. Resume card dropdown action to remove edit lock
-#: src/features/auth/pages/resume-password.tsx
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
-#: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
+#: src/app/builder/[resumeId]/-components/header.tsx
+#: src/app/dashboard/resumes/-components/menus/context-menu.tsx
+#: src/app/dashboard/resumes/-components/menus/dropdown-menu.tsx
 msgid "Unlock"
 msgstr "Déverrouiller"
 
-#: src/features/settings/authentication/components/passkeys.tsx
-msgid "Unnamed passkey"
-msgstr "Passe-partout sans nom"
-
-#: src/features/settings/pages/profile.tsx
-msgid "Unverified"
-msgstr "Non vérifié"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/custom.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/custom.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-item.tsx
 msgid "Update"
 msgstr "Modifier"
 
@@ -4816,16 +2601,6 @@ msgstr "Modifier un élément de synthèse existant"
 msgid "Update an existing volunteer experience"
 msgstr "Modifier une expérience de bénévolat existante"
 
-#. Primary action button to submit changed password
-#: src/dialogs/auth/change-password.tsx
-#: src/features/settings/authentication/components/password.tsx
-msgid "Update Password"
-msgstr "Modifier le mot de passe"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Update project bullets to show leadership, constraints, tradeoffs, and measurable outcomes."
-msgstr "Mettez à jour les points clés du projet pour y inclure le leadership, les contraintes, les compromis et les résultats mesurables."
-
 #: src/dialogs/resume/index.tsx
 msgid "Update Resume"
 msgstr "Modifier le CV"
@@ -4842,14 +2617,6 @@ msgstr "Mettez à jour les détails de cette candidature."
 msgid "Update this timeline note."
 msgstr "Mettez à jour cette note de chronologie."
 
-#: src/dialogs/auth/change-password.tsx
-msgid "Update your password"
-msgstr "Modifier votre mot de passe"
-
-#: src/dialogs/auth/change-password.tsx
-msgid "Updating your password..."
-msgstr "Mise à jour de votre mot de passe..."
-
 #: src/dialogs/resume/index.tsx
 msgid "Updating your resume..."
 msgstr "Mise à jour de votre CV..."
@@ -4858,15 +2625,11 @@ msgstr "Mise à jour de votre CV..."
 msgid "Upload .csv"
 msgstr "Téléverser un .csv"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Upload attachments"
-msgstr "Télécharger des pièces jointes"
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Upload picture"
 msgstr "Télécharger l'image"
 
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Uploading picture…"
 msgstr "Téléchargement de l'image…"
 
@@ -4874,18 +2637,12 @@ msgstr "Téléchargement de l'image…"
 msgid "Uploading…"
 msgstr "Téléversement…"
 
-#. Form field label for the generated public resume link in sharing settings
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "URL"
 msgstr "URL"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Use"
-msgstr "Utiliser"
-
+#: src/app/builder/[resumeId]/-sidebar/right/sections/design.tsx
 #: src/components/input/color-picker.tsx
-#: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Use color {color}"
 msgstr "Utilisez la couleur {color}"
 
@@ -4893,84 +2650,23 @@ msgstr "Utilisez la couleur {color}"
 msgid "Use sample"
 msgstr "Utiliser l'exemple"
 
-#. Label for username input on registration form
 #: src/dialogs/resume/sections/profile.tsx
-#: src/features/auth/pages/register.tsx
-#: src/features/settings/pages/profile.tsx
 msgid "Username"
 msgstr "Nom d’utilisateur"
-
-#: src/routes/_home/-sections/statistics.tsx
-msgid "Users"
-msgstr "Utilisateurs"
 
 #: src/libs/locale.ts
 msgid "Uzbek"
 msgstr "Ouzbékistanais"
 
-#: src/components/input/rich-input.tsx
-msgid "Valid URLs must start with http:// or https://."
-msgstr "Les URL valides doivent commencer par http:// ou https://."
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Vercel AI Gateway"
-msgstr "Passerelle Vercel AI"
-
-#: src/features/settings/pages/profile.tsx
-msgid "Verified"
-msgstr "Vérifié"
-
-#. Primary action button to submit 2FA code
-#. Primary action button to submit backup code
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Verify"
-msgstr "Vérifier"
-
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Verify with a Backup Code"
-msgstr "Vérifier avec un code de secours"
-
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Verifying backup code..."
-msgstr "Vérification du code de secours..."
-
-#: src/features/auth/pages/verify-2fa.tsx
-msgid "Verifying code..."
-msgstr "Vérification du code..."
-
-#: src/dialogs/auth/enable-two-factor.tsx
-msgid "Verifying code…"
-msgstr "Code de vérification…"
-
-#: src/features/auth/pages/resume-password.tsx
-msgid "Verifying password..."
-msgstr "Vérification du mot de passe..."
-
-#: src/features/auth/pages/register.tsx
-msgid "Verifying your email is required when resetting your password."
-msgstr "La vérification de votre adresse e-mail est requise lors de la réinitialisation de votre mot de passe."
-
-#: src/routes/builder/$resumeId/-components/version-history.tsx
-msgid "Version history"
-msgstr "Historique des versions"
-
 #: src/libs/locale.ts
 msgid "Vietnamese"
 msgstr "Vietnamien"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "Views"
-msgstr "Vues"
 
 #: src/dialogs/resume/sections/custom.tsx
 #: src/libs/resume/section-title.ts
 #: src/libs/resume/section.tsx
 msgid "Volunteer"
 msgstr "Bénévolat"
-
-#: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
-msgid "vs previous 30 days"
-msgstr "par rapport aux 30 jours précédents"
 
 #: src/dialogs/resume/import.tsx
 msgid "We couldn't detect the format automatically — please choose it above."
@@ -4980,6 +2676,7 @@ msgstr "Nous n'avons pas pu détecter le format automatiquement — veuillez le 
 msgid "We couldn't find that page"
 msgstr "Nous n'avons pas trouvé cette page."
 
+#: src/app/builder/[resumeId]/-sidebar/left/sections/basics.tsx
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -4989,28 +2686,14 @@ msgstr "Nous n'avons pas trouvé cette page."
 #: src/dialogs/resume/sections/publication.tsx
 #: src/dialogs/resume/sections/reference.tsx
 #: src/dialogs/resume/sections/volunteer.tsx
-#: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
 msgid "Website"
 msgstr "Site web"
 
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "What do you want to do?"
-msgstr "Qu'est-ce que vous voulez faire?"
-
-#: src/routes/builder/$resumeId/-sidebar/left/shared/section-menu.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/shared/section-menu.tsx
 msgid "What do you want to rename this section to?"
 msgstr "Comment voulez-vous renommer cette section ?"
 
-#: src/routes/_home/-sections/faq.tsx
-msgid "What makes Reactive Resume different from other resume builders?"
-msgstr "Qu'est-ce qui différencie Reactive Resume des autres outils de création de CV ?"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "What's new in the latest version?"
-msgstr "Quoi de neuf dans la dernière version ?"
-
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "When locked, the resume cannot be updated or deleted."
 msgstr "Lorsqu'il est verrouillé, le CV ne peut être ni modifié ni supprimé."
 
@@ -5022,78 +2705,13 @@ msgstr "D'où viennent les candidatures"
 msgid "Where your applications went"
 msgstr "Où sont allées vos candidatures"
 
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "Work OpenAI"
-msgstr "Travaillez avec OpenAI"
-
-#: src/routes/agent/-components/agent-chat.tsx
-msgid "Working…"
-msgstr "Travail…"
-
-#: src/features/applications/components/application-ai-copilot.tsx
-msgid "Worth a shot"
-msgstr "Ça vaut le coup d'essayer"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "X (Twitter)"
-msgstr "X (Twitter)"
-
-#: src/features/settings/integrations/components/ai-section.tsx
-msgid "xAI Grok"
-msgstr "xAI Grok"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Yes, Reactive Resume is available in multiple languages. You can choose your preferred language in the settings page, or using the language switcher in the top right corner. If you don't see your language, or you would like to improve the existing translations, you can <0>contribute to the translations on Crowdin<1> (opens in new tab)</1></0>."
-msgstr "Oui, Reactive Resume est disponible en plusieurs langues. Vous pouvez choisir votre langue préférée dans la page des paramètres, ou en utilisant le sélecteur de langue dans le coin supérieur droit. Si vous ne voyez pas votre langue, ou si vous souhaitez améliorer les traductions existantes, vous pouvez <0>contribuer aux traductions sur Crowdin<1> (s'ouvre dans un nouvel onglet)</1></0>."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Yes! Reactive Resume is completely free to use, with no hidden costs, premium tiers, or subscription fees. It's open-source and will always remain free."
-msgstr "Oui ! Reactive Resume est entièrement gratuit, sans frais cachés, ni droits d'entrée, ni frais d'abonnement. Il est open-source et restera toujours gratuit."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "You also have the option to deploy on your own servers using the Docker image."
-msgstr "Vous avez également la possibilité de déployer sur vos propres serveurs en utilisant l'image Docker."
-
-#: src/features/auth/pages/login.tsx
-msgid "You can also use your username to login."
-msgstr "Vous pouvez également utiliser votre nom d'utilisateur pour vous connecter."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "You can share your resume via a unique public URL, protect it with a password, or download it as a PDF to share directly. The choice is yours!"
-msgstr "Vous pouvez partager votre CV via une URL publique unique, le protéger par un mot de passe ou le télécharger au format PDF pour le partager directement. À vous de choisir !"
-
 #: src/hooks/use-form-blocker.tsx
 msgid "You have unsaved changes that will be lost."
 msgstr "Vous avez des modifications non enregistrées qui seront perdues."
 
-#: src/features/auth/pages/forgot-password.tsx
-#: src/features/auth/pages/register.tsx
-msgid "You've got mail!"
-msgstr "Vous avez du courrier !"
-
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Your account has been deleted successfully."
-msgstr "Votre compte a été supprimé avec succès."
-
-#: src/dialogs/api-key/create.tsx
-msgid "Your API key has been copied to the clipboard."
-msgstr "Votre clé API a été copiée dans le presse-papiers."
-
-#: src/routes/builder/$resumeId/-components/preview-page.tsx
+#: src/app/builder/[resumeId]/-components/preview-page.tsx
 msgid "Your changes are saved automatically."
 msgstr "Vos modifications sont enregistrées automatiquement."
-
-#: src/features/settings/pages/danger-zone.tsx
-msgid "Your data has been exported successfully."
-msgstr "Vos données ont été exportées avec succès."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Your data is secure, and never shared or sold to anyone."
-msgstr "Vos données sont sécurisées et ne sont jamais partagées ou vendues à qui que ce soit."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Your data is stored securely and is never shared with third parties. You can also self-host Reactive Resume on your own servers for complete control over your data."
-msgstr "Vos données sont stockées en toute sécurité et ne sont jamais partagées avec des tiers. Vous pouvez également héberger Reactive Resume sur vos propres serveurs pour un contrôle total de vos données."
 
 #: src/features/resume/builder/draft.ts
 msgid "Your latest changes could not be saved."
@@ -5103,24 +2721,11 @@ msgstr "Vos dernières modifications n'ont pas pu être enregistrées."
 msgid "Your legacy styles remain active until you explicitly activate this Semantic CSS draft."
 msgstr "Vos styles hérités restent actifs jusqu'à ce que vous activiez explicitement ce brouillon CSS sémantique."
 
-#: src/features/auth/pages/reset-password.tsx
-msgid "Your password has been reset successfully. You can now sign in with your new password."
-msgstr "Votre mot de passe a été réinitialisé avec succès. Vous pouvez maintenant vous connecter avec votre nouveau mot de passe."
-
-#: src/dialogs/auth/change-password.tsx
-msgid "Your password has been updated successfully."
-msgstr "Votre mot de passe a été mis à jour avec succès."
-
-#: src/features/settings/pages/profile.tsx
-msgid "Your profile has been updated successfully."
-msgstr "Votre profil a été mis à jour avec succès."
-
 #: src/dialogs/resume/index.tsx
 msgid "Your resume has been created successfully."
 msgstr "Votre CV a été créé avec succès."
 
-#: src/routes/builder/$resumeId/-components/header.tsx
-#: src/routes/dashboard/resumes/-components/menus/use-resume-menu-actions.ts
+#: src/app/builder/[resumeId]/-components/header.tsx
 msgid "Your resume has been deleted successfully."
 msgstr "Votre CV a été supprimé avec succès."
 
@@ -5132,40 +2737,26 @@ msgstr "Votre CV a été dupliqué avec succès."
 msgid "Your resume has been imported successfully."
 msgstr "Votre CV a été importé avec succès."
 
-#: src/routes/builder/$resumeId/-components/version-history.tsx
-msgid "Your resume has been restored to the selected version."
-msgstr "Votre CV a été restauré à la version sélectionnée."
-
 #: src/dialogs/resume/index.tsx
 msgid "Your resume has been updated successfully."
 msgstr "Votre CV a été mis à jour avec succès."
 
-#: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
-msgid "Your resume's public link is currently protected by a password. Share the password only with people you trust."
-msgstr "Le lien public de votre CV est actuellement protégé par un mot de passe. Ne communiquez ce mot de passe qu'à des personnes de confiance."
-
-#: src/routes/_home/-sections/donate.tsx
-msgid "Your support ensures the project remains free and accessible for everyone, now and in the future."
-msgstr "Grâce à votre soutien, le projet reste gratuit et accessible à tous, aujourd'hui et à l'avenir."
-
-#: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
+#: src/app/builder/[resumeId]/-sidebar/left/sections/picture.tsx
 msgid "Zoom"
 msgstr "Zoom"
 
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Zoom in"
 msgstr "Zoom avant"
 
-#: src/routes/agent/-components/resume-pane.tsx
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Zoom level"
 msgstr "Niveau de zoom"
 
-#: src/routes/builder/$resumeId/-components/dock.tsx
+#: src/app/builder/[resumeId]/-components/dock.tsx
 msgid "Zoom out"
 msgstr "Zoom arrière"
 
 #: src/libs/locale.ts
 msgid "Zulu"
 msgstr "Zoulou"
-
