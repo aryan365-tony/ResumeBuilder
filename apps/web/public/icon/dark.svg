@@ -1,0 +1,7 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<title>Elevate CV</title>
+<rect x="128" y="64" width="256" height="384" rx="32" stroke="#FAFAFA" stroke-width="32"/>
+<line x1="192" y1="192" x2="320" y2="192" stroke="#FAFAFA" stroke-width="32" stroke-linecap="round"/>
+<line x1="192" y1="256" x2="320" y2="256" stroke="#FAFAFA" stroke-width="32" stroke-linecap="round"/>
+<line x1="192" y1="320" x2="256" y2="320" stroke="#FAFAFA" stroke-width="32" stroke-linecap="round"/>
+</svg>
