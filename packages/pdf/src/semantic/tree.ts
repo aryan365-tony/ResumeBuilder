@@ -264,13 +264,13 @@ const buildItem = ({
 	parentKey: string;
 	data: ResumeData;
 	requireItemHeaderPrimitive?: boolean;
-}): SemanticNode => {
+}): SemanticNode | null => {
 	const key = semanticNodeKeys.item(parentKey, item.id);
 	const website = itemWebsite(item);
 	const headerKey = semanticNodeKeys.itemHeader(key);
 	const headerChildren: SemanticNode[] = [];
 	const bodyChildren: SemanticNode[] = [];
-	const headerFieldNames = ITEM_HEADER_FIELDS[type];
+	const headerFieldNames = ITEM_HEADER_FIELDS[type] || [];
 	const direction = isRTL(data.metadata.page.locale) ? "rtl" : "ltr";
 
 	if (
@@ -286,6 +286,10 @@ const buildItem = ({
 				roles: ["decoration"],
 			}),
 		);
+	}
+
+	if (!STANDARD_FIELD_REGISTRY[type]) {
+		return null;
 	}
 
 	for (const name of Object.keys(STANDARD_FIELD_REGISTRY[type])) {
@@ -342,10 +346,12 @@ const buildItem = ({
 				data,
 				requireItemHeaderPrimitive: false,
 			});
-			bodyChildren.push({
-				...roleNode,
-				roles: ["experience-role", "nested-role"],
-			});
+			if (roleNode) {
+				bodyChildren.push({
+					...roleNode,
+					roles: ["experience-role", "nested-role"],
+				} as SemanticNode);
+			}
 		}
 	}
 
@@ -452,15 +458,17 @@ const buildSection = ({
 			part.owner.kind === "item-header" &&
 			(part.owner.sectionTypes === undefined || part.owner.sectionTypes.includes(descriptor.type)),
 	);
-	const items = filterItems(descriptor.section.items, descriptor.type).map((item) =>
-		buildItem({
-			item,
-			type: descriptor.type,
-			parentKey: itemsKey,
-			data,
-			requireItemHeaderPrimitive,
-		}),
-	);
+	const items = filterItems(descriptor.section.items, descriptor.type)
+		.map((item) =>
+			buildItem({
+				item,
+				type: descriptor.type,
+				parentKey: itemsKey,
+				data,
+				requireItemHeaderPrimitive,
+			}),
+		)
+		.filter((node): node is SemanticNode => node !== null);
 
 	return semanticNode({
 		key,
